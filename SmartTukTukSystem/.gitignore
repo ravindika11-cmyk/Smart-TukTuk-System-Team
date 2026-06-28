@@ -1,0 +1,21 @@
+# Visual Studio internal files
+.vs/
+*.vsidx
+*.suo
+*.cache
+*.user
+*.backup
+
+# Build output
+bin/
+obj/
+
+# Layout files
+DocumentLayout.json
+DocumentLayout.backup.json
+ListAbsolute.txt
+
+# Compiled files
+*.exe
+*.pdb
+*.dll
