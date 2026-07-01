@@ -12,6 +12,7 @@ namespace SmartTukTukSystem.Forms
         {
             InitializeComponent();
             userRole = role;
+            // Member 7 task completed 
         }
 
         private void DashboardForm_Load(object sender, EventArgs e)
