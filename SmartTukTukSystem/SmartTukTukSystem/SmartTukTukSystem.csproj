@@ -128,6 +128,8 @@
     <EmbeddedResource Include="Forms\LoginForm.resx">
       <DependentUpon>LoginForm.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MechanicForm.resx">
+      <DependentUpon>MechanicForm.cs</DependentUpon>
     <EmbeddedResource Include="Forms\VehicleForm.resx">
       <DependentUpon>VehicleForm.cs</DependentUpon>
     </EmbeddedResource>
