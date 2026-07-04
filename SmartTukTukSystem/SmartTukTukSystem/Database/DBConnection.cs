@@ -10,7 +10,7 @@ namespace SmartTukTukSystem.Database
     public class DBConnection
     {
         private string connectionString =
-           "Data Source=WATHSARANI\\SQLEXPRESS;" + 
+           "Data Source=.\\SQLEXPRESS;" + 
             "Initial Catalog=SmartTukTukDB;" +
             "Integrated Security=True;" +
             "TrustServerCertificate=True";
