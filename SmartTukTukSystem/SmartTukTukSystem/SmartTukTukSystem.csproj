@@ -129,10 +129,11 @@
       <DependentUpon>LoginForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\MechanicForm.resx">
-      <DependentUpon>MechanicForm.cs</DependentUpon>
-    <EmbeddedResource Include="Forms\VehicleForm.resx">
-      <DependentUpon>VehicleForm.cs</DependentUpon>
-    </EmbeddedResource>
+  <DependentUpon>MechanicForm.cs</DependentUpon>
+</EmbeddedResource>
+<EmbeddedResource Include="Forms\VehicleForm.resx">
+  <DependentUpon>VehicleForm.cs</DependentUpon>
+</EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
