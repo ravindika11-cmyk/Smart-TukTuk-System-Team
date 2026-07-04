@@ -1,0 +1,10 @@
+C:\Users\User\source\repos\Smart-TukTuk-System-Team\SmartTukTukSystem\SmartTukTukSystem\obj\Debug\SmartTukTukSystem.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\Smart-TukTuk-System-Team\SmartTukTukSystem\SmartTukTukSystem\obj\Debug\SmartTukTukSystem.Properties.Resources.resources
+C:\Users\User\source\repos\Smart-TukTuk-System-Team\SmartTukTukSystem\SmartTukTukSystem\obj\Debug\SmartTukTukSystem.csproj.GenerateResource.cache
+C:\Users\User\source\repos\Smart-TukTuk-System-Team\SmartTukTukSystem\SmartTukTukSystem\obj\Debug\SmartTukTukSystem.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Smart-TukTuk-System-Team\SmartTukTukSystem\SmartTukTukSystem\obj\Debug\SmartTukTukSystem.Forms.InventoryForm.resources
+C:\Users\User\source\repos\Smart-TukTuk-System-Team\SmartTukTukSystem\SmartTukTukSystem\bin\Debug\SmartTukTukSystem.exe.config
+C:\Users\User\source\repos\Smart-TukTuk-System-Team\SmartTukTukSystem\SmartTukTukSystem\bin\Debug\SmartTukTukSystem.exe
+C:\Users\User\source\repos\Smart-TukTuk-System-Team\SmartTukTukSystem\SmartTukTukSystem\bin\Debug\SmartTukTukSystem.pdb
+C:\Users\User\source\repos\Smart-TukTuk-System-Team\SmartTukTukSystem\SmartTukTukSystem\obj\Debug\SmartTukTukSystem.exe
+C:\Users\User\source\repos\Smart-TukTuk-System-Team\SmartTukTukSystem\SmartTukTukSystem\obj\Debug\SmartTukTukSystem.pdb
