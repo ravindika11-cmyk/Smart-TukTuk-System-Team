@@ -19,3 +19,4 @@ ListAbsolute.txt
 *.exe
 *.pdb
 *.dll
+UpgradeLog*.htm
