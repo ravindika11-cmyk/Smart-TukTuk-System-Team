@@ -50,82 +50,95 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Location = new System.Drawing.Point(0, 0);
+            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(35, 13);
+            this.label1.Size = new System.Drawing.Size(44, 16);
             this.label1.TabIndex = 0;
             this.label1.Text = "label1";
             // 
             // lblMechanicID
             // 
             this.lblMechanicID.AutoSize = true;
-            this.lblMechanicID.Location = new System.Drawing.Point(83, 33);
+            this.lblMechanicID.Location = new System.Drawing.Point(111, 41);
+            this.lblMechanicID.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblMechanicID.Name = "lblMechanicID";
-            this.lblMechanicID.Size = new System.Drawing.Size(71, 13);
+            this.lblMechanicID.Size = new System.Drawing.Size(84, 16);
             this.lblMechanicID.TabIndex = 1;
             this.lblMechanicID.Text = "Mechanic ID ";
             // 
             // txtMechanicID
             // 
-            this.txtMechanicID.Location = new System.Drawing.Point(243, 30);
+            this.txtMechanicID.Location = new System.Drawing.Point(324, 37);
+            this.txtMechanicID.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtMechanicID.Name = "txtMechanicID";
             this.txtMechanicID.ReadOnly = true;
-            this.txtMechanicID.Size = new System.Drawing.Size(145, 20);
+            this.txtMechanicID.Size = new System.Drawing.Size(192, 22);
             this.txtMechanicID.TabIndex = 3;
             // 
             // lblMechanicName
             // 
             this.lblMechanicName.AutoSize = true;
-            this.lblMechanicName.Location = new System.Drawing.Point(83, 88);
+            this.lblMechanicName.Location = new System.Drawing.Point(111, 108);
+            this.lblMechanicName.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblMechanicName.Name = "lblMechanicName";
-            this.lblMechanicName.Size = new System.Drawing.Size(88, 13);
+            this.lblMechanicName.Size = new System.Drawing.Size(108, 16);
             this.lblMechanicName.TabIndex = 4;
             this.lblMechanicName.Text = "Mechanic Name ";
             // 
             // txtMechanicName
             // 
-            this.txtMechanicName.Location = new System.Drawing.Point(243, 88);
+            this.txtMechanicName.Location = new System.Drawing.Point(324, 108);
+            this.txtMechanicName.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtMechanicName.Name = "txtMechanicName";
-            this.txtMechanicName.Size = new System.Drawing.Size(100, 20);
+            this.txtMechanicName.Size = new System.Drawing.Size(132, 22);
             this.txtMechanicName.TabIndex = 5;
             // 
             // lblPhone
             // 
             this.lblPhone.AutoSize = true;
-            this.lblPhone.Location = new System.Drawing.Point(83, 138);
+            this.lblPhone.Location = new System.Drawing.Point(111, 170);
+            this.lblPhone.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblPhone.Name = "lblPhone";
-            this.lblPhone.Size = new System.Drawing.Size(38, 13);
+            this.lblPhone.Size = new System.Drawing.Size(46, 16);
             this.lblPhone.TabIndex = 6;
             this.lblPhone.Text = "Phone";
             // 
             // txtPhone
             // 
-            this.txtPhone.Location = new System.Drawing.Point(243, 135);
+            this.txtPhone.Location = new System.Drawing.Point(324, 166);
+            this.txtPhone.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtPhone.Name = "txtPhone";
-            this.txtPhone.Size = new System.Drawing.Size(100, 20);
+            this.txtPhone.Size = new System.Drawing.Size(132, 22);
             this.txtPhone.TabIndex = 7;
             // 
             // lblAvailablity
             // 
             this.lblAvailablity.AutoSize = true;
-            this.lblAvailablity.Location = new System.Drawing.Point(83, 184);
+            this.lblAvailablity.Location = new System.Drawing.Point(111, 226);
+            this.lblAvailablity.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblAvailablity.Name = "lblAvailablity";
-            this.lblAvailablity.Size = new System.Drawing.Size(59, 13);
+            this.lblAvailablity.Size = new System.Drawing.Size(75, 16);
             this.lblAvailablity.TabIndex = 8;
             this.lblAvailablity.Text = "Availability ";
             // 
             // cmbAvailability
             // 
             this.cmbAvailability.FormattingEnabled = true;
-            this.cmbAvailability.Location = new System.Drawing.Point(243, 184);
+            this.cmbAvailability.Items.AddRange(new object[] {
+            "Available",
+            "Not Available"});
+            this.cmbAvailability.Location = new System.Drawing.Point(324, 226);
+            this.cmbAvailability.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.cmbAvailability.Name = "cmbAvailability";
-            this.cmbAvailability.Size = new System.Drawing.Size(121, 21);
+            this.cmbAvailability.Size = new System.Drawing.Size(160, 24);
             this.cmbAvailability.TabIndex = 9;
             // 
             // btnSearch
             // 
-            this.btnSearch.Location = new System.Drawing.Point(365, 269);
+            this.btnSearch.Location = new System.Drawing.Point(487, 331);
+            this.btnSearch.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnSearch.Name = "btnSearch";
-            this.btnSearch.Size = new System.Drawing.Size(75, 23);
+            this.btnSearch.Size = new System.Drawing.Size(100, 28);
             this.btnSearch.TabIndex = 13;
             this.btnSearch.Text = "Search ";
             this.btnSearch.UseVisualStyleBackColor = true;
@@ -133,9 +146,10 @@
             // 
             // btnClear
             // 
-            this.btnClear.Location = new System.Drawing.Point(468, 269);
+            this.btnClear.Location = new System.Drawing.Point(624, 331);
+            this.btnClear.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnClear.Name = "btnClear";
-            this.btnClear.Size = new System.Drawing.Size(75, 23);
+            this.btnClear.Size = new System.Drawing.Size(100, 28);
             this.btnClear.TabIndex = 14;
             this.btnClear.Text = "Clear";
             this.btnClear.UseVisualStyleBackColor = true;
@@ -144,17 +158,20 @@
             // dgvMechanics
             // 
             this.dgvMechanics.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvMechanics.Location = new System.Drawing.Point(455, 33);
+            this.dgvMechanics.Location = new System.Drawing.Point(607, 41);
+            this.dgvMechanics.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.dgvMechanics.Name = "dgvMechanics";
-            this.dgvMechanics.Size = new System.Drawing.Size(304, 163);
+            this.dgvMechanics.RowHeadersWidth = 51;
+            this.dgvMechanics.Size = new System.Drawing.Size(405, 201);
             this.dgvMechanics.TabIndex = 15;
             this.dgvMechanics.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvMechanics_CellClick);
             // 
             // btnAdd
             // 
-            this.btnAdd.Location = new System.Drawing.Point(58, 269);
+            this.btnAdd.Location = new System.Drawing.Point(77, 331);
+            this.btnAdd.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnAdd.Name = "btnAdd";
-            this.btnAdd.Size = new System.Drawing.Size(75, 23);
+            this.btnAdd.Size = new System.Drawing.Size(100, 28);
             this.btnAdd.TabIndex = 16;
             this.btnAdd.Text = "Add";
             this.btnAdd.UseVisualStyleBackColor = true;
@@ -162,9 +179,10 @@
             // 
             // btnUpdate
             // 
-            this.btnUpdate.Location = new System.Drawing.Point(165, 269);
+            this.btnUpdate.Location = new System.Drawing.Point(220, 331);
+            this.btnUpdate.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnUpdate.Name = "btnUpdate";
-            this.btnUpdate.Size = new System.Drawing.Size(75, 23);
+            this.btnUpdate.Size = new System.Drawing.Size(100, 28);
             this.btnUpdate.TabIndex = 17;
             this.btnUpdate.Text = "Update";
             this.btnUpdate.UseVisualStyleBackColor = true;
@@ -172,9 +190,10 @@
             // 
             // btndelete
             // 
-            this.btndelete.Location = new System.Drawing.Point(268, 269);
+            this.btndelete.Location = new System.Drawing.Point(357, 331);
+            this.btndelete.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btndelete.Name = "btndelete";
-            this.btndelete.Size = new System.Drawing.Size(75, 23);
+            this.btndelete.Size = new System.Drawing.Size(100, 28);
             this.btndelete.TabIndex = 18;
             this.btndelete.Text = "Delete";
             this.btndelete.UseVisualStyleBackColor = true;
@@ -182,9 +201,9 @@
             // 
             // MechanicForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(1067, 554);
             this.Controls.Add(this.btndelete);
             this.Controls.Add(this.btnUpdate);
             this.Controls.Add(this.btnAdd);
@@ -200,6 +219,7 @@
             this.Controls.Add(this.txtMechanicID);
             this.Controls.Add(this.lblMechanicID);
             this.Controls.Add(this.label1);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "MechanicForm";
             this.Text = "MechanicForm";
             this.Load += new System.EventHandler(this.MechanicForm_Load);
