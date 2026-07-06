@@ -131,6 +131,9 @@
     <EmbeddedResource Include="Forms\BillingForm.resx">
       <DependentUpon>BillingForm.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BreakdownForm.resx">
+  <DependentUpon>BreakdownForm.cs</DependentUpon>
+</EmbeddedResource>
     <EmbeddedResource Include="Forms\CustomerLoginForm.resx">
       <DependentUpon>CustomerLoginForm.cs</DependentUpon>
     </EmbeddedResource>
