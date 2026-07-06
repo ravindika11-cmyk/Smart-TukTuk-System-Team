@@ -1,4 +1,4 @@
-﻿namespace SmartTukTukSystem.Forms
+namespace SmartTukTukSystem.Forms
 {
     partial class VehicleForm
     {
@@ -28,6 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(VehicleForm));
+            this.lblTitle = new System.Windows.Forms.Label();
             this.lblVehicleID = new System.Windows.Forms.Label();
             this.txtVehicleID = new System.Windows.Forms.TextBox();
             this.lblCustomer = new System.Windows.Forms.Label();
@@ -45,137 +50,202 @@
             ((System.ComponentModel.ISupportInitialize)(this.dgvVehicles)).BeginInit();
             this.SuspendLayout();
             // 
+            // lblTitle
+            // 
+            this.lblTitle.AutoSize = true;
+            this.lblTitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 13.8F, System.Drawing.FontStyle.Bold);
+            this.lblTitle.ForeColor = System.Drawing.Color.White;
+            this.lblTitle.Location = new System.Drawing.Point(20, 22);
+            this.lblTitle.Name = "lblTitle";
+            this.lblTitle.Size = new System.Drawing.Size(239, 31);
+            this.lblTitle.TabIndex = 0;
+            this.lblTitle.Text = "Vehicle Management";
+            // 
             // lblVehicleID
             // 
             this.lblVehicleID.AutoSize = true;
-            this.lblVehicleID.Location = new System.Drawing.Point(85, 33);
+            this.lblVehicleID.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold);
+            this.lblVehicleID.ForeColor = System.Drawing.Color.Black;
+            this.lblVehicleID.Location = new System.Drawing.Point(244, 108);
             this.lblVehicleID.Name = "lblVehicleID";
-            this.lblVehicleID.Size = new System.Drawing.Size(56, 13);
-            this.lblVehicleID.TabIndex = 0;
+            this.lblVehicleID.Size = new System.Drawing.Size(89, 23);
+            this.lblVehicleID.TabIndex = 1;
             this.lblVehicleID.Text = "Vehicle ID";
             // 
             // txtVehicleID
             // 
-            this.txtVehicleID.Location = new System.Drawing.Point(175, 30);
+            this.txtVehicleID.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(230)))), ((int)(((byte)(230)))), ((int)(((byte)(230)))));
+            this.txtVehicleID.Font = new System.Drawing.Font("Segoe UI", 10.2F);
+            this.txtVehicleID.Location = new System.Drawing.Point(434, 108);
             this.txtVehicleID.Name = "txtVehicleID";
             this.txtVehicleID.ReadOnly = true;
-            this.txtVehicleID.Size = new System.Drawing.Size(100, 20);
-            this.txtVehicleID.TabIndex = 1;
+            this.txtVehicleID.Size = new System.Drawing.Size(200, 30);
+            this.txtVehicleID.TabIndex = 2;
             // 
             // lblCustomer
             // 
             this.lblCustomer.AutoSize = true;
-            this.lblCustomer.Location = new System.Drawing.Point(85, 61);
+            this.lblCustomer.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold);
+            this.lblCustomer.ForeColor = System.Drawing.Color.Black;
+            this.lblCustomer.Location = new System.Drawing.Point(244, 143);
             this.lblCustomer.Name = "lblCustomer";
-            this.lblCustomer.Size = new System.Drawing.Size(51, 13);
-            this.lblCustomer.TabIndex = 2;
+            this.lblCustomer.Size = new System.Drawing.Size(87, 23);
+            this.lblCustomer.TabIndex = 3;
             this.lblCustomer.Text = "Customer";
             // 
             // cmbCustomer
             // 
             this.cmbCustomer.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbCustomer.Font = new System.Drawing.Font("Segoe UI", 10.2F);
             this.cmbCustomer.FormattingEnabled = true;
-            this.cmbCustomer.Location = new System.Drawing.Point(175, 56);
+            this.cmbCustomer.Location = new System.Drawing.Point(434, 143);
             this.cmbCustomer.Name = "cmbCustomer";
-            this.cmbCustomer.Size = new System.Drawing.Size(121, 21);
-            this.cmbCustomer.TabIndex = 3;
+            this.cmbCustomer.Size = new System.Drawing.Size(200, 31);
+            this.cmbCustomer.TabIndex = 4;
             // 
             // lalRegNo
             // 
             this.lalRegNo.AutoSize = true;
-            this.lalRegNo.Location = new System.Drawing.Point(85, 87);
+            this.lalRegNo.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold);
+            this.lalRegNo.ForeColor = System.Drawing.Color.Black;
+            this.lalRegNo.Location = new System.Drawing.Point(244, 178);
             this.lalRegNo.Name = "lalRegNo";
-            this.lalRegNo.Size = new System.Drawing.Size(80, 13);
-            this.lalRegNo.TabIndex = 4;
+            this.lalRegNo.Size = new System.Drawing.Size(136, 23);
+            this.lalRegNo.TabIndex = 5;
             this.lalRegNo.Text = "Registration No";
             // 
             // txtRegNo
             // 
-            this.txtRegNo.Location = new System.Drawing.Point(175, 84);
+            this.txtRegNo.Font = new System.Drawing.Font("Segoe UI", 10.2F);
+            this.txtRegNo.Location = new System.Drawing.Point(434, 178);
             this.txtRegNo.Name = "txtRegNo";
-            this.txtRegNo.Size = new System.Drawing.Size(100, 20);
-            this.txtRegNo.TabIndex = 5;
+            this.txtRegNo.Size = new System.Drawing.Size(200, 30);
+            this.txtRegNo.TabIndex = 6;
             // 
             // lblModel
             // 
             this.lblModel.AutoSize = true;
-            this.lblModel.Location = new System.Drawing.Point(85, 113);
+            this.lblModel.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold);
+            this.lblModel.ForeColor = System.Drawing.Color.Black;
+            this.lblModel.Location = new System.Drawing.Point(244, 213);
             this.lblModel.Name = "lblModel";
-            this.lblModel.Size = new System.Drawing.Size(36, 13);
-            this.lblModel.TabIndex = 6;
+            this.lblModel.Size = new System.Drawing.Size(61, 23);
+            this.lblModel.TabIndex = 7;
             this.lblModel.Text = "Model";
             // 
             // txtModel
             // 
-            this.txtModel.Location = new System.Drawing.Point(175, 110);
+            this.txtModel.Font = new System.Drawing.Font("Segoe UI", 10.2F);
+            this.txtModel.Location = new System.Drawing.Point(434, 213);
             this.txtModel.Name = "txtModel";
-            this.txtModel.Size = new System.Drawing.Size(100, 20);
-            this.txtModel.TabIndex = 7;
+            this.txtModel.Size = new System.Drawing.Size(200, 30);
+            this.txtModel.TabIndex = 8;
             // 
             // btnAdd
             // 
-            this.btnAdd.Location = new System.Drawing.Point(88, 148);
+            this.btnAdd.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(92)))), ((int)(((byte)(203)))));
+            this.btnAdd.FlatAppearance.BorderSize = 0;
+            this.btnAdd.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnAdd.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.btnAdd.ForeColor = System.Drawing.Color.White;
+            this.btnAdd.Location = new System.Drawing.Point(160, 257);
             this.btnAdd.Name = "btnAdd";
-            this.btnAdd.Size = new System.Drawing.Size(75, 23);
-            this.btnAdd.TabIndex = 8;
+            this.btnAdd.Size = new System.Drawing.Size(110, 47);
+            this.btnAdd.TabIndex = 9;
             this.btnAdd.Text = "Add";
-            this.btnAdd.UseVisualStyleBackColor = true;
+            this.btnAdd.UseVisualStyleBackColor = false;
             this.btnAdd.Click += new System.EventHandler(this.btnAdd_Click);
             // 
             // btnUpdate
             // 
-            this.btnUpdate.Location = new System.Drawing.Point(170, 148);
+            this.btnUpdate.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(127)))), ((int)(((byte)(232)))));
+            this.btnUpdate.FlatAppearance.BorderSize = 0;
+            this.btnUpdate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnUpdate.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.btnUpdate.ForeColor = System.Drawing.Color.White;
+            this.btnUpdate.Location = new System.Drawing.Point(276, 257);
             this.btnUpdate.Name = "btnUpdate";
-            this.btnUpdate.Size = new System.Drawing.Size(75, 23);
-            this.btnUpdate.TabIndex = 9;
+            this.btnUpdate.Size = new System.Drawing.Size(110, 47);
+            this.btnUpdate.TabIndex = 10;
             this.btnUpdate.Text = "Update";
-            this.btnUpdate.UseVisualStyleBackColor = true;
+            this.btnUpdate.UseVisualStyleBackColor = false;
             this.btnUpdate.Click += new System.EventHandler(this.btnUpdate_Click);
             // 
             // btnDelete
             // 
-            this.btnDelete.Location = new System.Drawing.Point(253, 148);
+            this.btnDelete.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(230)))), ((int)(((byte)(57)))), ((int)(((byte)(70)))));
+            this.btnDelete.FlatAppearance.BorderSize = 0;
+            this.btnDelete.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnDelete.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.btnDelete.ForeColor = System.Drawing.Color.White;
+            this.btnDelete.Location = new System.Drawing.Point(392, 257);
             this.btnDelete.Name = "btnDelete";
-            this.btnDelete.Size = new System.Drawing.Size(75, 23);
-            this.btnDelete.TabIndex = 10;
+            this.btnDelete.Size = new System.Drawing.Size(110, 47);
+            this.btnDelete.TabIndex = 11;
             this.btnDelete.Text = "Delete";
-            this.btnDelete.UseVisualStyleBackColor = true;
+            this.btnDelete.UseVisualStyleBackColor = false;
             this.btnDelete.Click += new System.EventHandler(this.btnDelete_Click);
             // 
             // btnSearch
             // 
-            this.btnSearch.Location = new System.Drawing.Point(334, 148);
+            this.btnSearch.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(61)))), ((int)(((byte)(47)))), ((int)(((byte)(140)))));
+            this.btnSearch.FlatAppearance.BorderSize = 0;
+            this.btnSearch.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSearch.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.btnSearch.ForeColor = System.Drawing.Color.White;
+            this.btnSearch.Location = new System.Drawing.Point(508, 257);
             this.btnSearch.Name = "btnSearch";
-            this.btnSearch.Size = new System.Drawing.Size(75, 23);
-            this.btnSearch.TabIndex = 11;
+            this.btnSearch.Size = new System.Drawing.Size(110, 47);
+            this.btnSearch.TabIndex = 12;
             this.btnSearch.Text = "Search";
-            this.btnSearch.UseVisualStyleBackColor = true;
+            this.btnSearch.UseVisualStyleBackColor = false;
             this.btnSearch.Click += new System.EventHandler(this.btnSearch_Click);
             // 
             // btnClear
             // 
-            this.btnClear.Location = new System.Drawing.Point(416, 148);
+            this.btnClear.BackColor = System.Drawing.Color.White;
+            this.btnClear.FlatAppearance.BorderSize = 0;
+            this.btnClear.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnClear.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.btnClear.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(61)))), ((int)(((byte)(47)))), ((int)(((byte)(140)))));
+            this.btnClear.Location = new System.Drawing.Point(624, 257);
             this.btnClear.Name = "btnClear";
-            this.btnClear.Size = new System.Drawing.Size(75, 23);
-            this.btnClear.TabIndex = 12;
+            this.btnClear.Size = new System.Drawing.Size(110, 47);
+            this.btnClear.TabIndex = 13;
             this.btnClear.Text = "Clear";
-            this.btnClear.UseVisualStyleBackColor = true;
+            this.btnClear.UseVisualStyleBackColor = false;
             this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
             // 
             // dgvVehicles
             // 
+            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black;
+            this.dgvVehicles.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            this.dgvVehicles.BackgroundColor = System.Drawing.Color.White;
+            this.dgvVehicles.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(92)))), ((int)(((byte)(203)))));
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.Black;
+            this.dgvVehicles.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             this.dgvVehicles.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvVehicles.Location = new System.Drawing.Point(88, 214);
+            this.dgvVehicles.Location = new System.Drawing.Point(160, 323);
             this.dgvVehicles.Name = "dgvVehicles";
-            this.dgvVehicles.Size = new System.Drawing.Size(240, 150);
-            this.dgvVehicles.TabIndex = 13;
+            this.dgvVehicles.RowHeadersWidth = 51;
+            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.Black;
+            this.dgvVehicles.RowsDefaultCellStyle = dataGridViewCellStyle3;
+            this.dgvVehicles.RowTemplate.Height = 24;
+            this.dgvVehicles.Size = new System.Drawing.Size(574, 217);
+            this.dgvVehicles.TabIndex = 14;
             this.dgvVehicles.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvVehicles_CellClick);
             // 
             // VehicleForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
+            this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.ClientSize = new System.Drawing.Size(880, 600);
+            this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.dgvVehicles);
             this.Controls.Add(this.btnClear);
             this.Controls.Add(this.btnSearch);
@@ -190,7 +260,9 @@
             this.Controls.Add(this.lblCustomer);
             this.Controls.Add(this.txtVehicleID);
             this.Controls.Add(this.lblVehicleID);
+            this.DoubleBuffered = true;
             this.Name = "VehicleForm";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "VehicleForm";
             this.Load += new System.EventHandler(this.VehicleForm_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvVehicles)).EndInit();
@@ -201,6 +273,7 @@
 
         #endregion
 
+        private System.Windows.Forms.Label lblTitle;
         private System.Windows.Forms.Label lblVehicleID;
         private System.Windows.Forms.TextBox txtVehicleID;
         private System.Windows.Forms.Label lblCustomer;
