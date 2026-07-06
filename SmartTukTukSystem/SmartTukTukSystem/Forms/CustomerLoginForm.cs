@@ -1,11 +1,6 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using SmartTukTukSystem.Database;
+using System;
+using System.Data.SqlClient;
 using System.Windows.Forms;
 
 namespace SmartTukTukSystem.Forms
@@ -15,6 +10,52 @@ namespace SmartTukTukSystem.Forms
         public CustomerLoginForm()
         {
             InitializeComponent();
+        }
+
+        private void btnLogin_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                DBConnection db = new DBConnection();
+                using (SqlConnection con = db.GetConnection())
+                {
+                    con.Open();
+
+                    string query = "SELECT * FROM Customers WHERE Username=@username AND Password=@password";
+                    SqlCommand cmd = new SqlCommand(query, con);
+                    cmd.Parameters.AddWithValue("@username", txtUsername.Text);
+                    cmd.Parameters.AddWithValue("@password", txtPassword.Text);
+
+                    SqlDataReader reader = cmd.ExecuteReader();
+
+                    if (reader.Read())
+                    {
+                        int customerId = Convert.ToInt32(reader["CustomerID"]);
+                        string customerName = reader["CustomerName"].ToString();
+
+                        reader.Close();
+
+                       // CustomerDashboardForm dashboard = new CustomerDashboardForm(customerId, customerName);
+                        //Bdashboard.Show();
+                        this.Hide();
+                    }
+                    else
+                    {
+                        MessageBox.Show("Invalid Username or Password!");
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+        }
+
+        private void btnRegisterLink_Click(object sender, EventArgs e)
+        {
+            CustomerRegisterForm registerForm = new CustomerRegisterForm();
+            registerForm.Show();
+            this.Close();
         }
     }
 }
