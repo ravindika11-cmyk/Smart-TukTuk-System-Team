@@ -1,4 +1,4 @@
-﻿using SmartTukTukSystem.Database;
+using SmartTukTukSystem.Database;
 using System;
 using System.Data;
 using System.Data.SqlClient;
@@ -185,6 +185,11 @@ namespace SmartTukTukSystem.Forms
                 txtPhone.Text = row.Cells["Phone"].Value.ToString();
                 cmbAvailability.SelectedItem = row.Cells["Availability"].Value.ToString();
             }
+        }
+
+        private void dgvMechanics_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
         }
     }
 }
