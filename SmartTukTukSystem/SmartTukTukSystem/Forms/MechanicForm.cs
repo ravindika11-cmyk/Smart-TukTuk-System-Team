@@ -186,5 +186,10 @@ namespace SmartTukTukSystem.Forms
                 cmbAvailability.SelectedItem = row.Cells["Availability"].Value.ToString();
             }
         }
+
+        private void dgvMechanics_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
     }
 }

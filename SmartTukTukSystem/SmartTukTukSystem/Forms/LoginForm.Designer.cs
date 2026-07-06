@@ -42,7 +42,7 @@
             this.lblUsername.AutoSize = true;
             this.lblUsername.BackColor = System.Drawing.Color.Transparent;
             this.lblUsername.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblUsername.Location = new System.Drawing.Point(315, 228);
+            this.lblUsername.Location = new System.Drawing.Point(311, 228);
             this.lblUsername.Name = "lblUsername";
             this.lblUsername.Size = new System.Drawing.Size(80, 20);
             this.lblUsername.TabIndex = 0;
@@ -51,7 +51,7 @@
             // 
             // txtUsername
             // 
-            this.txtUsername.Location = new System.Drawing.Point(401, 272);
+            this.txtUsername.Location = new System.Drawing.Point(397, 228);
             this.txtUsername.Name = "txtUsername";
             this.txtUsername.Size = new System.Drawing.Size(113, 25);
             this.txtUsername.TabIndex = 1;
@@ -61,7 +61,7 @@
             this.lblPassword.AutoSize = true;
             this.lblPassword.BackColor = System.Drawing.Color.Transparent;
             this.lblPassword.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPassword.Location = new System.Drawing.Point(315, 273);
+            this.lblPassword.Location = new System.Drawing.Point(311, 277);
             this.lblPassword.Name = "lblPassword";
             this.lblPassword.Size = new System.Drawing.Size(76, 20);
             this.lblPassword.TabIndex = 2;
@@ -70,7 +70,7 @@
             // txtPassword
             // 
             this.txtPassword.BackColor = System.Drawing.SystemColors.Window;
-            this.txtPassword.Location = new System.Drawing.Point(401, 228);
+            this.txtPassword.Location = new System.Drawing.Point(397, 272);
             this.txtPassword.Name = "txtPassword";
             this.txtPassword.Size = new System.Drawing.Size(113, 25);
             this.txtPassword.TabIndex = 3;
@@ -81,7 +81,7 @@
             // 
             this.btnLogin.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnLogin.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLogin.Location = new System.Drawing.Point(430, 313);
+            this.btnLogin.Location = new System.Drawing.Point(397, 317);
             this.btnLogin.Name = "btnLogin";
             this.btnLogin.Size = new System.Drawing.Size(63, 31);
             this.btnLogin.TabIndex = 4;
@@ -95,7 +95,7 @@
             this.btnCustomerPortal.FlatAppearance.BorderColor = System.Drawing.Color.Brown;
             this.btnCustomerPortal.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCustomerPortal.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnCustomerPortal.Location = new System.Drawing.Point(305, 361);
+            this.btnCustomerPortal.Location = new System.Drawing.Point(301, 368);
             this.btnCustomerPortal.Name = "btnCustomerPortal";
             this.btnCustomerPortal.Size = new System.Drawing.Size(221, 36);
             this.btnCustomerPortal.TabIndex = 5;
@@ -119,6 +119,7 @@
             this.DoubleBuffered = true;
             this.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Name = "LoginForm";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Load += new System.EventHandler(this.LoginForm_Load);
             this.ResumeLayout(false);
             this.PerformLayout();

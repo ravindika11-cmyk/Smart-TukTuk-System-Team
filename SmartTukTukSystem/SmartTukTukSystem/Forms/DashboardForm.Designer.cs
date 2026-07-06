@@ -46,7 +46,7 @@
             this.lblTitle.BackColor = System.Drawing.Color.Transparent;
             this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTitle.ForeColor = System.Drawing.SystemColors.Control;
-            this.lblTitle.Location = new System.Drawing.Point(413, 36);
+            this.lblTitle.Location = new System.Drawing.Point(326, 20);
             this.lblTitle.Name = "lblTitle";
             this.lblTitle.Size = new System.Drawing.Size(432, 23);
             this.lblTitle.TabIndex = 0;
@@ -61,7 +61,7 @@
             this.btnCustomers.ForeColor = System.Drawing.Color.White;
             this.btnCustomers.Location = new System.Drawing.Point(194, 232);
             this.btnCustomers.Name = "btnCustomers";
-            this.btnCustomers.Size = new System.Drawing.Size(160, 60);
+            this.btnCustomers.Size = new System.Drawing.Size(160, 70);
             this.btnCustomers.TabIndex = 1;
             this.btnCustomers.Text = "Customers";
             this.btnCustomers.UseVisualStyleBackColor = false;
@@ -76,7 +76,7 @@
             this.btnVehicles.ForeColor = System.Drawing.Color.White;
             this.btnVehicles.Location = new System.Drawing.Point(522, 232);
             this.btnVehicles.Name = "btnVehicles";
-            this.btnVehicles.Size = new System.Drawing.Size(160, 60);
+            this.btnVehicles.Size = new System.Drawing.Size(160, 70);
             this.btnVehicles.TabIndex = 2;
             this.btnVehicles.Text = "Vehicles";
             this.btnVehicles.UseVisualStyleBackColor = false;
@@ -91,7 +91,7 @@
             this.btnMechanics.ForeColor = System.Drawing.Color.White;
             this.btnMechanics.Location = new System.Drawing.Point(356, 146);
             this.btnMechanics.Name = "btnMechanics";
-            this.btnMechanics.Size = new System.Drawing.Size(160, 60);
+            this.btnMechanics.Size = new System.Drawing.Size(160, 70);
             this.btnMechanics.TabIndex = 3;
             this.btnMechanics.Text = "Mechanics";
             this.btnMechanics.UseVisualStyleBackColor = false;
@@ -106,7 +106,7 @@
             this.btnBreakdowns.ForeColor = System.Drawing.Color.White;
             this.btnBreakdowns.Location = new System.Drawing.Point(194, 322);
             this.btnBreakdowns.Name = "btnBreakdowns";
-            this.btnBreakdowns.Size = new System.Drawing.Size(160, 60);
+            this.btnBreakdowns.Size = new System.Drawing.Size(160, 70);
             this.btnBreakdowns.TabIndex = 4;
             this.btnBreakdowns.Text = "Breakdowns";
             this.btnBreakdowns.UseVisualStyleBackColor = false;
@@ -119,9 +119,9 @@
             this.btnInventory.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnInventory.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnInventory.ForeColor = System.Drawing.Color.White;
-            this.btnInventory.Location = new System.Drawing.Point(356, 400);
+            this.btnInventory.Location = new System.Drawing.Point(356, 409);
             this.btnInventory.Name = "btnInventory";
-            this.btnInventory.Size = new System.Drawing.Size(160, 60);
+            this.btnInventory.Size = new System.Drawing.Size(160, 70);
             this.btnInventory.TabIndex = 5;
             this.btnInventory.Text = "Inventory";
             this.btnInventory.UseVisualStyleBackColor = false;
@@ -136,7 +136,7 @@
             this.btnBilling.ForeColor = System.Drawing.Color.White;
             this.btnBilling.Location = new System.Drawing.Point(522, 322);
             this.btnBilling.Name = "btnBilling";
-            this.btnBilling.Size = new System.Drawing.Size(160, 60);
+            this.btnBilling.Size = new System.Drawing.Size(160, 70);
             this.btnBilling.TabIndex = 6;
             this.btnBilling.Text = "Billing";
             this.btnBilling.UseVisualStyleBackColor = false;
@@ -161,12 +161,13 @@
             this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button1.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button1.ForeColor = System.Drawing.SystemColors.Control;
-            this.button1.Location = new System.Drawing.Point(724, 484);
+            this.button1.Location = new System.Drawing.Point(699, 469);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(84, 36);
+            this.button1.Size = new System.Drawing.Size(94, 36);
             this.button1.TabIndex = 9;
             this.button1.Text = "Logout";
             this.button1.UseVisualStyleBackColor = false;
+            this.button1.Click += new System.EventHandler(this.btnLogout_Click);
             // 
             // DashboardForm
             // 
@@ -175,7 +176,7 @@
             this.BackColor = System.Drawing.SystemColors.ControlDark;
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(885, 569);
+            this.ClientSize = new System.Drawing.Size(882, 553);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.btnBilling);
@@ -186,6 +187,7 @@
             this.Controls.Add(this.btnCustomers);
             this.Controls.Add(this.lblTitle);
             this.Name = "DashboardForm";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "DashboardForm";
             this.Load += new System.EventHandler(this.DashboardForm_Load);
             this.ResumeLayout(false);

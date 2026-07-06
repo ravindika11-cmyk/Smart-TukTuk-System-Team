@@ -18,6 +18,10 @@ namespace SmartTukTukSystem.Forms
 
         private void InitializeComponent()
         {
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(BillingForm));
             this.txtInvoiceID = new System.Windows.Forms.TextBox();
             this.cmbCustomer = new System.Windows.Forms.ComboBox();
             this.txtServiceCharge = new System.Windows.Forms.TextBox();
@@ -36,107 +40,146 @@ namespace SmartTukTukSystem.Forms
             this.lblTotalAmount = new System.Windows.Forms.Label();
             this.dtpInvoiceDate = new System.Windows.Forms.DateTimePicker();
             this.lblInvoiceDate = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.dgvInvoices)).BeginInit();
             this.SuspendLayout();
             // 
             // txtInvoiceID
             // 
-            this.txtInvoiceID.Location = new System.Drawing.Point(150, 9);
+            this.txtInvoiceID.Location = new System.Drawing.Point(379, 98);
             this.txtInvoiceID.Name = "txtInvoiceID";
             this.txtInvoiceID.ReadOnly = true;
-            this.txtInvoiceID.Size = new System.Drawing.Size(200, 22);
+            this.txtInvoiceID.Size = new System.Drawing.Size(200, 30);
             this.txtInvoiceID.TabIndex = 0;
             // 
             // cmbCustomer
             // 
             this.cmbCustomer.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbCustomer.Location = new System.Drawing.Point(150, 37);
+            this.cmbCustomer.Location = new System.Drawing.Point(379, 126);
             this.cmbCustomer.Name = "cmbCustomer";
-            this.cmbCustomer.Size = new System.Drawing.Size(200, 24);
+            this.cmbCustomer.Size = new System.Drawing.Size(200, 31);
             this.cmbCustomer.TabIndex = 1;
             // 
             // txtServiceCharge
             // 
-            this.txtServiceCharge.Location = new System.Drawing.Point(150, 67);
+            this.txtServiceCharge.Location = new System.Drawing.Point(379, 156);
             this.txtServiceCharge.Name = "txtServiceCharge";
-            this.txtServiceCharge.Size = new System.Drawing.Size(200, 22);
+            this.txtServiceCharge.Size = new System.Drawing.Size(200, 30);
             this.txtServiceCharge.TabIndex = 2;
             this.txtServiceCharge.TextChanged += new System.EventHandler(this.txtServiceCharge_TextChanged);
             // 
             // txtPartsCharge
             // 
-            this.txtPartsCharge.Location = new System.Drawing.Point(150, 95);
+            this.txtPartsCharge.Location = new System.Drawing.Point(379, 184);
             this.txtPartsCharge.Name = "txtPartsCharge";
-            this.txtPartsCharge.Size = new System.Drawing.Size(200, 22);
+            this.txtPartsCharge.Size = new System.Drawing.Size(200, 30);
             this.txtPartsCharge.TabIndex = 3;
             this.txtPartsCharge.TextChanged += new System.EventHandler(this.txtPartsCharge_TextChanged);
             // 
             // txtTotalAmount
             // 
-            this.txtTotalAmount.Location = new System.Drawing.Point(150, 127);
+            this.txtTotalAmount.Location = new System.Drawing.Point(379, 216);
             this.txtTotalAmount.Name = "txtTotalAmount";
             this.txtTotalAmount.ReadOnly = true;
-            this.txtTotalAmount.Size = new System.Drawing.Size(200, 22);
+            this.txtTotalAmount.Size = new System.Drawing.Size(200, 30);
             this.txtTotalAmount.TabIndex = 4;
             // 
             // btnAdd
             // 
-            this.btnAdd.Location = new System.Drawing.Point(30, 240);
+            this.btnAdd.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(92)))), ((int)(((byte)(203)))));
+            this.btnAdd.FlatAppearance.BorderSize = 0;
+            this.btnAdd.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnAdd.ForeColor = System.Drawing.Color.White;
+            this.btnAdd.Location = new System.Drawing.Point(147, 293);
             this.btnAdd.Name = "btnAdd";
-            this.btnAdd.Size = new System.Drawing.Size(85, 35);
+            this.btnAdd.Size = new System.Drawing.Size(110, 47);
             this.btnAdd.TabIndex = 5;
             this.btnAdd.Text = "Add";
+            this.btnAdd.UseVisualStyleBackColor = false;
             this.btnAdd.Click += new System.EventHandler(this.btnAdd_Click);
             // 
             // btnUpdate
             // 
-            this.btnUpdate.Location = new System.Drawing.Point(125, 240);
+            this.btnUpdate.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(127)))), ((int)(((byte)(232)))));
+            this.btnUpdate.FlatAppearance.BorderSize = 0;
+            this.btnUpdate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnUpdate.ForeColor = System.Drawing.Color.White;
+            this.btnUpdate.Location = new System.Drawing.Point(263, 293);
             this.btnUpdate.Name = "btnUpdate";
-            this.btnUpdate.Size = new System.Drawing.Size(85, 35);
+            this.btnUpdate.Size = new System.Drawing.Size(110, 47);
             this.btnUpdate.TabIndex = 6;
             this.btnUpdate.Text = "Update";
+            this.btnUpdate.UseVisualStyleBackColor = false;
             this.btnUpdate.Click += new System.EventHandler(this.btnUpdate_Click);
             // 
             // btnDelete
             // 
-            this.btnDelete.Location = new System.Drawing.Point(220, 240);
+            this.btnDelete.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(230)))), ((int)(((byte)(57)))), ((int)(((byte)(70)))));
+            this.btnDelete.FlatAppearance.BorderSize = 0;
+            this.btnDelete.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnDelete.ForeColor = System.Drawing.Color.White;
+            this.btnDelete.Location = new System.Drawing.Point(379, 293);
             this.btnDelete.Name = "btnDelete";
-            this.btnDelete.Size = new System.Drawing.Size(85, 35);
+            this.btnDelete.Size = new System.Drawing.Size(110, 47);
             this.btnDelete.TabIndex = 7;
             this.btnDelete.Text = "Delete";
+            this.btnDelete.UseVisualStyleBackColor = false;
             this.btnDelete.Click += new System.EventHandler(this.btnDelete_Click);
             // 
             // btnSearch
             // 
-            this.btnSearch.Location = new System.Drawing.Point(315, 240);
+            this.btnSearch.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(61)))), ((int)(((byte)(47)))), ((int)(((byte)(140)))));
+            this.btnSearch.FlatAppearance.BorderSize = 0;
+            this.btnSearch.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSearch.ForeColor = System.Drawing.Color.White;
+            this.btnSearch.Location = new System.Drawing.Point(495, 293);
             this.btnSearch.Name = "btnSearch";
-            this.btnSearch.Size = new System.Drawing.Size(85, 35);
+            this.btnSearch.Size = new System.Drawing.Size(110, 47);
             this.btnSearch.TabIndex = 8;
             this.btnSearch.Text = "Search";
+            this.btnSearch.UseVisualStyleBackColor = false;
             this.btnSearch.Click += new System.EventHandler(this.btnSearch_Click);
             // 
             // btnClear
             // 
-            this.btnClear.Location = new System.Drawing.Point(410, 240);
+            this.btnClear.FlatAppearance.BorderSize = 0;
+            this.btnClear.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnClear.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(61)))), ((int)(((byte)(47)))), ((int)(((byte)(140)))));
+            this.btnClear.Location = new System.Drawing.Point(611, 293);
             this.btnClear.Name = "btnClear";
-            this.btnClear.Size = new System.Drawing.Size(85, 35);
+            this.btnClear.Size = new System.Drawing.Size(110, 47);
             this.btnClear.TabIndex = 9;
             this.btnClear.Text = "Clear";
             this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
             // 
             // dgvInvoices
             // 
+            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black;
+            this.dgvInvoices.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            this.dgvInvoices.BackgroundColor = System.Drawing.Color.White;
+            this.dgvInvoices.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.dgvInvoices.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvInvoices.Location = new System.Drawing.Point(30, 290);
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvInvoices.DefaultCellStyle = dataGridViewCellStyle2;
+            this.dgvInvoices.Location = new System.Drawing.Point(147, 355);
             this.dgvInvoices.Name = "dgvInvoices";
             this.dgvInvoices.RowHeadersWidth = 51;
-            this.dgvInvoices.Size = new System.Drawing.Size(550, 180);
+            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.Black;
+            this.dgvInvoices.RowsDefaultCellStyle = dataGridViewCellStyle3;
+            this.dgvInvoices.Size = new System.Drawing.Size(574, 150);
             this.dgvInvoices.TabIndex = 10;
             this.dgvInvoices.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvInvoices_CellClick);
             // 
             // lblInvoiceID
             // 
-            this.lblInvoiceID.Location = new System.Drawing.Point(30, 9);
+            this.lblInvoiceID.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblInvoiceID.Location = new System.Drawing.Point(245, 98);
             this.lblInvoiceID.Name = "lblInvoiceID";
             this.lblInvoiceID.Size = new System.Drawing.Size(100, 23);
             this.lblInvoiceID.TabIndex = 11;
@@ -144,7 +187,8 @@ namespace SmartTukTukSystem.Forms
             // 
             // lblCustomer
             // 
-            this.lblCustomer.Location = new System.Drawing.Point(30, 40);
+            this.lblCustomer.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCustomer.Location = new System.Drawing.Point(245, 129);
             this.lblCustomer.Name = "lblCustomer";
             this.lblCustomer.Size = new System.Drawing.Size(100, 23);
             this.lblCustomer.TabIndex = 12;
@@ -152,7 +196,8 @@ namespace SmartTukTukSystem.Forms
             // 
             // lblServiceCharge
             // 
-            this.lblServiceCharge.Location = new System.Drawing.Point(30, 66);
+            this.lblServiceCharge.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblServiceCharge.Location = new System.Drawing.Point(245, 155);
             this.lblServiceCharge.Name = "lblServiceCharge";
             this.lblServiceCharge.Size = new System.Drawing.Size(100, 23);
             this.lblServiceCharge.TabIndex = 13;
@@ -160,7 +205,8 @@ namespace SmartTukTukSystem.Forms
             // 
             // lblPartsCharge
             // 
-            this.lblPartsCharge.Location = new System.Drawing.Point(30, 98);
+            this.lblPartsCharge.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblPartsCharge.Location = new System.Drawing.Point(245, 187);
             this.lblPartsCharge.Name = "lblPartsCharge";
             this.lblPartsCharge.Size = new System.Drawing.Size(100, 23);
             this.lblPartsCharge.TabIndex = 14;
@@ -168,7 +214,8 @@ namespace SmartTukTukSystem.Forms
             // 
             // lblTotalAmount
             // 
-            this.lblTotalAmount.Location = new System.Drawing.Point(30, 130);
+            this.lblTotalAmount.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTotalAmount.Location = new System.Drawing.Point(245, 216);
             this.lblTotalAmount.Name = "lblTotalAmount";
             this.lblTotalAmount.Size = new System.Drawing.Size(100, 23);
             this.lblTotalAmount.TabIndex = 15;
@@ -177,23 +224,39 @@ namespace SmartTukTukSystem.Forms
             // dtpInvoiceDate
             // 
             this.dtpInvoiceDate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpInvoiceDate.Location = new System.Drawing.Point(150, 155);
+            this.dtpInvoiceDate.Location = new System.Drawing.Point(379, 252);
             this.dtpInvoiceDate.Name = "dtpInvoiceDate";
-            this.dtpInvoiceDate.Size = new System.Drawing.Size(200, 22);
+            this.dtpInvoiceDate.Size = new System.Drawing.Size(200, 30);
             this.dtpInvoiceDate.TabIndex = 16;
             // 
             // lblInvoiceDate
             // 
             this.lblInvoiceDate.AutoSize = true;
-            this.lblInvoiceDate.Location = new System.Drawing.Point(33, 160);
+            this.lblInvoiceDate.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblInvoiceDate.Location = new System.Drawing.Point(245, 252);
             this.lblInvoiceDate.Name = "lblInvoiceDate";
-            this.lblInvoiceDate.Size = new System.Drawing.Size(82, 16);
+            this.lblInvoiceDate.Size = new System.Drawing.Size(109, 23);
             this.lblInvoiceDate.TabIndex = 17;
             this.lblInvoiceDate.Text = "Invoice Date";
             // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.BackColor = System.Drawing.Color.Transparent;
+            this.label1.Font = new System.Drawing.Font("Segoe UI", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.White;
+            this.label1.Location = new System.Drawing.Point(44, 18);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(233, 31);
+            this.label1.TabIndex = 18;
+            this.label1.Text = "Billing Management";
+            // 
             // BillingForm
             // 
-            this.ClientSize = new System.Drawing.Size(620, 500);
+            this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
+            this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.ClientSize = new System.Drawing.Size(882, 553);
+            this.Controls.Add(this.label1);
             this.Controls.Add(this.lblInvoiceDate);
             this.Controls.Add(this.dtpInvoiceDate);
             this.Controls.Add(this.txtInvoiceID);
@@ -212,7 +275,10 @@ namespace SmartTukTukSystem.Forms
             this.Controls.Add(this.lblServiceCharge);
             this.Controls.Add(this.lblPartsCharge);
             this.Controls.Add(this.lblTotalAmount);
+            this.DoubleBuffered = true;
+            this.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Name = "BillingForm";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Billing Management System";
             this.Load += new System.EventHandler(this.BillingForm_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvInvoices)).EndInit();
@@ -239,5 +305,6 @@ namespace SmartTukTukSystem.Forms
         private System.Windows.Forms.Label lblTotalAmount;
         private DateTimePicker dtpInvoiceDate;
         private Label lblInvoiceDate;
+        private Label label1;
     }
 }
