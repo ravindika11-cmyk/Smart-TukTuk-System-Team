@@ -43,8 +43,8 @@ namespace SmartTukTukSystem.Forms
                     SqlDataReader reader = cmd.ExecuteReader();
                     if (reader.Read())
                     {
-                        lblPhone.Text = reader["Phone"].ToString();
-                        lblAddress.Text = reader["Address"].ToString();
+                        lblPhoneTitle.Text = reader["Phone"].ToString();
+                        lblAddressTitle.Text = reader["Address"].ToString();
                     }
                     reader.Close();
                 }
@@ -111,6 +111,21 @@ namespace SmartTukTukSystem.Forms
             CustomerLoginForm loginForm = new CustomerLoginForm();
             loginForm.Show();
             this.Close();
+        }
+
+        private void lblAddress_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblPhone_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dgvInvoices_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
         }
     }
 }

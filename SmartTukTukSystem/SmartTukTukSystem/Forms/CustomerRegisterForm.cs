@@ -71,5 +71,10 @@ namespace SmartTukTukSystem.Forms
         {
             this.Close();
         }
+
+        private void txtAddress_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

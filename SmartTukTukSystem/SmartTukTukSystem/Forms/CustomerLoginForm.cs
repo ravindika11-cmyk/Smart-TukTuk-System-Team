@@ -35,8 +35,8 @@ namespace SmartTukTukSystem.Forms
 
                         reader.Close();
 
-                       // CustomerDashboardForm dashboard = new CustomerDashboardForm(customerId, customerName);
-                        //Bdashboard.Show();
+                        CustomerDashboardForm dashboard = new CustomerDashboardForm(customerId, customerName);
+                        dashboard.Show();
                         this.Hide();
                     }
                     else
@@ -56,6 +56,11 @@ namespace SmartTukTukSystem.Forms
             CustomerRegisterForm registerForm = new CustomerRegisterForm();
             registerForm.Show();
             this.Close();
+        }
+
+        private void CustomerLoginForm_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

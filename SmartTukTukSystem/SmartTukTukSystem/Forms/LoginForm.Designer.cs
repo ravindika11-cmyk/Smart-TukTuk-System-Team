@@ -79,9 +79,10 @@
             // 
             // btnLogin
             // 
+            this.btnLogin.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnLogin.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnLogin.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLogin.Location = new System.Drawing.Point(397, 317);
+            this.btnLogin.Location = new System.Drawing.Point(397, 312);
             this.btnLogin.Name = "btnLogin";
             this.btnLogin.Size = new System.Drawing.Size(63, 31);
             this.btnLogin.TabIndex = 4;
@@ -91,11 +92,13 @@
             // 
             // btnCustomerPortal
             // 
-            this.btnCustomerPortal.BackColor = System.Drawing.Color.IndianRed;
-            this.btnCustomerPortal.FlatAppearance.BorderColor = System.Drawing.Color.Brown;
+            this.btnCustomerPortal.BackColor = System.Drawing.Color.Maroon;
+            this.btnCustomerPortal.FlatAppearance.BorderColor = System.Drawing.Color.White;
+            this.btnCustomerPortal.FlatAppearance.BorderSize = 3;
             this.btnCustomerPortal.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnCustomerPortal.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnCustomerPortal.Location = new System.Drawing.Point(301, 368);
+            this.btnCustomerPortal.Font = new System.Drawing.Font("Segoe UI Semibold", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCustomerPortal.ForeColor = System.Drawing.Color.White;
+            this.btnCustomerPortal.Location = new System.Drawing.Point(302, 370);
             this.btnCustomerPortal.Name = "btnCustomerPortal";
             this.btnCustomerPortal.Size = new System.Drawing.Size(221, 36);
             this.btnCustomerPortal.TabIndex = 5;

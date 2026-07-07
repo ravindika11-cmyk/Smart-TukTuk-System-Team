@@ -53,8 +53,8 @@ namespace SmartTukTukSystem.Forms
             // 
             this.lblMechanicID.AutoSize = true;
             this.lblMechanicID.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblMechanicID.Location = new System.Drawing.Point(211, 97);
-            this.lblMechanicID.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
+            this.lblMechanicID.Location = new System.Drawing.Point(190, 97);
+            this.lblMechanicID.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblMechanicID.Name = "lblMechanicID";
             this.lblMechanicID.Size = new System.Drawing.Size(113, 23);
             this.lblMechanicID.TabIndex = 1;
@@ -62,19 +62,20 @@ namespace SmartTukTukSystem.Forms
             // 
             // txtMechanicID
             // 
-            this.txtMechanicID.Location = new System.Drawing.Point(405, 97);
-            this.txtMechanicID.Margin = new System.Windows.Forms.Padding(5, 6, 5, 6);
+            this.txtMechanicID.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtMechanicID.Location = new System.Drawing.Point(364, 97);
+            this.txtMechanicID.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.txtMechanicID.Name = "txtMechanicID";
             this.txtMechanicID.ReadOnly = true;
-            this.txtMechanicID.Size = new System.Drawing.Size(239, 30);
+            this.txtMechanicID.Size = new System.Drawing.Size(216, 30);
             this.txtMechanicID.TabIndex = 3;
             // 
             // lblMechanicName
             // 
             this.lblMechanicName.AutoSize = true;
             this.lblMechanicName.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblMechanicName.Location = new System.Drawing.Point(211, 139);
-            this.lblMechanicName.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
+            this.lblMechanicName.Location = new System.Drawing.Point(190, 139);
+            this.lblMechanicName.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblMechanicName.Name = "lblMechanicName";
             this.lblMechanicName.Size = new System.Drawing.Size(142, 23);
             this.lblMechanicName.TabIndex = 4;
@@ -82,18 +83,19 @@ namespace SmartTukTukSystem.Forms
             // 
             // txtMechanicName
             // 
-            this.txtMechanicName.Location = new System.Drawing.Point(407, 139);
-            this.txtMechanicName.Margin = new System.Windows.Forms.Padding(5, 6, 5, 6);
+            this.txtMechanicName.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtMechanicName.Location = new System.Drawing.Point(366, 139);
+            this.txtMechanicName.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.txtMechanicName.Name = "txtMechanicName";
-            this.txtMechanicName.Size = new System.Drawing.Size(239, 30);
+            this.txtMechanicName.Size = new System.Drawing.Size(216, 30);
             this.txtMechanicName.TabIndex = 5;
             // 
             // lblPhone
             // 
             this.lblPhone.AutoSize = true;
             this.lblPhone.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPhone.Location = new System.Drawing.Point(211, 181);
-            this.lblPhone.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
+            this.lblPhone.Location = new System.Drawing.Point(190, 181);
+            this.lblPhone.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblPhone.Name = "lblPhone";
             this.lblPhone.Size = new System.Drawing.Size(59, 23);
             this.lblPhone.TabIndex = 6;
@@ -101,18 +103,19 @@ namespace SmartTukTukSystem.Forms
             // 
             // txtPhone
             // 
-            this.txtPhone.Location = new System.Drawing.Point(407, 181);
-            this.txtPhone.Margin = new System.Windows.Forms.Padding(5, 6, 5, 6);
+            this.txtPhone.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtPhone.Location = new System.Drawing.Point(366, 181);
+            this.txtPhone.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.txtPhone.Name = "txtPhone";
-            this.txtPhone.Size = new System.Drawing.Size(239, 30);
+            this.txtPhone.Size = new System.Drawing.Size(216, 30);
             this.txtPhone.TabIndex = 7;
             // 
             // lblAvailablity
             // 
             this.lblAvailablity.AutoSize = true;
             this.lblAvailablity.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblAvailablity.Location = new System.Drawing.Point(211, 223);
-            this.lblAvailablity.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
+            this.lblAvailablity.Location = new System.Drawing.Point(190, 223);
+            this.lblAvailablity.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblAvailablity.Name = "lblAvailablity";
             this.lblAvailablity.Size = new System.Drawing.Size(106, 23);
             this.lblAvailablity.TabIndex = 8;
@@ -120,14 +123,15 @@ namespace SmartTukTukSystem.Forms
             // 
             // cmbAvailability
             // 
+            this.cmbAvailability.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbAvailability.FormattingEnabled = true;
             this.cmbAvailability.Items.AddRange(new object[] {
             "Available",
             "Not Available"});
-            this.cmbAvailability.Location = new System.Drawing.Point(407, 223);
-            this.cmbAvailability.Margin = new System.Windows.Forms.Padding(5, 6, 5, 6);
+            this.cmbAvailability.Location = new System.Drawing.Point(366, 223);
+            this.cmbAvailability.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.cmbAvailability.Name = "cmbAvailability";
-            this.cmbAvailability.Size = new System.Drawing.Size(239, 31);
+            this.cmbAvailability.Size = new System.Drawing.Size(216, 31);
             this.cmbAvailability.TabIndex = 9;
             // 
             // btnSearch
@@ -135,11 +139,12 @@ namespace SmartTukTukSystem.Forms
             this.btnSearch.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(61)))), ((int)(((byte)(47)))), ((int)(((byte)(140)))));
             this.btnSearch.FlatAppearance.BorderSize = 0;
             this.btnSearch.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSearch.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSearch.ForeColor = System.Drawing.Color.White;
-            this.btnSearch.Location = new System.Drawing.Point(511, 266);
-            this.btnSearch.Margin = new System.Windows.Forms.Padding(5, 6, 5, 6);
+            this.btnSearch.Location = new System.Drawing.Point(460, 266);
+            this.btnSearch.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.btnSearch.Name = "btnSearch";
-            this.btnSearch.Size = new System.Drawing.Size(125, 40);
+            this.btnSearch.Size = new System.Drawing.Size(112, 40);
             this.btnSearch.TabIndex = 13;
             this.btnSearch.Text = "Search ";
             this.btnSearch.UseVisualStyleBackColor = false;
@@ -147,11 +152,12 @@ namespace SmartTukTukSystem.Forms
             // 
             // btnClear
             // 
+            this.btnClear.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnClear.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(61)))), ((int)(((byte)(47)))), ((int)(((byte)(140)))));
-            this.btnClear.Location = new System.Drawing.Point(646, 266);
-            this.btnClear.Margin = new System.Windows.Forms.Padding(5, 6, 5, 6);
+            this.btnClear.Location = new System.Drawing.Point(581, 266);
+            this.btnClear.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.btnClear.Name = "btnClear";
-            this.btnClear.Size = new System.Drawing.Size(125, 40);
+            this.btnClear.Size = new System.Drawing.Size(112, 40);
             this.btnClear.TabIndex = 14;
             this.btnClear.Text = "Clear";
             this.btnClear.UseVisualStyleBackColor = true;
@@ -164,13 +170,13 @@ namespace SmartTukTukSystem.Forms
             this.dgvMechanics.BackgroundColor = System.Drawing.Color.White;
             this.dgvMechanics.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.dgvMechanics.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvMechanics.Location = new System.Drawing.Point(106, 328);
-            this.dgvMechanics.Margin = new System.Windows.Forms.Padding(5, 6, 5, 6);
+            this.dgvMechanics.Location = new System.Drawing.Point(95, 328);
+            this.dgvMechanics.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.dgvMechanics.Name = "dgvMechanics";
             this.dgvMechanics.RowHeadersWidth = 51;
             dataGridViewCellStyle2.ForeColor = System.Drawing.Color.Black;
             this.dgvMechanics.RowsDefaultCellStyle = dataGridViewCellStyle2;
-            this.dgvMechanics.Size = new System.Drawing.Size(665, 174);
+            this.dgvMechanics.Size = new System.Drawing.Size(598, 174);
             this.dgvMechanics.TabIndex = 15;
             this.dgvMechanics.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvMechanics_CellClick);
             this.dgvMechanics.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvMechanics_CellContentClick);
@@ -180,11 +186,12 @@ namespace SmartTukTukSystem.Forms
             this.btnAdd.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(92)))), ((int)(((byte)(203)))));
             this.btnAdd.FlatAppearance.BorderSize = 0;
             this.btnAdd.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnAdd.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAdd.ForeColor = System.Drawing.Color.White;
-            this.btnAdd.Location = new System.Drawing.Point(106, 266);
-            this.btnAdd.Margin = new System.Windows.Forms.Padding(5, 6, 5, 6);
+            this.btnAdd.Location = new System.Drawing.Point(95, 266);
+            this.btnAdd.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.btnAdd.Name = "btnAdd";
-            this.btnAdd.Size = new System.Drawing.Size(125, 40);
+            this.btnAdd.Size = new System.Drawing.Size(112, 40);
             this.btnAdd.TabIndex = 16;
             this.btnAdd.Text = "Add";
             this.btnAdd.UseVisualStyleBackColor = false;
@@ -195,11 +202,12 @@ namespace SmartTukTukSystem.Forms
             this.btnUpdate.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(142)))), ((int)(((byte)(127)))), ((int)(((byte)(232)))));
             this.btnUpdate.FlatAppearance.BorderSize = 0;
             this.btnUpdate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnUpdate.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnUpdate.ForeColor = System.Drawing.Color.White;
-            this.btnUpdate.Location = new System.Drawing.Point(241, 266);
-            this.btnUpdate.Margin = new System.Windows.Forms.Padding(5, 6, 5, 6);
+            this.btnUpdate.Location = new System.Drawing.Point(217, 266);
+            this.btnUpdate.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.btnUpdate.Name = "btnUpdate";
-            this.btnUpdate.Size = new System.Drawing.Size(125, 40);
+            this.btnUpdate.Size = new System.Drawing.Size(112, 40);
             this.btnUpdate.TabIndex = 17;
             this.btnUpdate.Text = "Update";
             this.btnUpdate.UseVisualStyleBackColor = false;
@@ -210,11 +218,12 @@ namespace SmartTukTukSystem.Forms
             this.btndelete.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(230)))), ((int)(((byte)(57)))), ((int)(((byte)(70)))));
             this.btndelete.FlatAppearance.BorderSize = 0;
             this.btndelete.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btndelete.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btndelete.ForeColor = System.Drawing.Color.White;
-            this.btndelete.Location = new System.Drawing.Point(376, 266);
-            this.btndelete.Margin = new System.Windows.Forms.Padding(5, 6, 5, 6);
+            this.btndelete.Location = new System.Drawing.Point(338, 266);
+            this.btndelete.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.btndelete.Name = "btndelete";
-            this.btndelete.Size = new System.Drawing.Size(125, 40);
+            this.btndelete.Size = new System.Drawing.Size(112, 40);
             this.btndelete.TabIndex = 18;
             this.btndelete.Text = "Delete";
             this.btndelete.UseVisualStyleBackColor = false;
@@ -226,7 +235,7 @@ namespace SmartTukTukSystem.Forms
             this.label1.BackColor = System.Drawing.Color.Transparent;
             this.label1.Font = new System.Drawing.Font("Segoe UI", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.White;
-            this.label1.Location = new System.Drawing.Point(33, 20);
+            this.label1.Location = new System.Drawing.Point(30, 20);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(265, 31);
             this.label1.TabIndex = 19;
@@ -234,11 +243,11 @@ namespace SmartTukTukSystem.Forms
             // 
             // MechanicForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 23F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(882, 553);
+            this.ClientSize = new System.Drawing.Size(794, 553);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.btndelete);
             this.Controls.Add(this.btnUpdate);
@@ -255,8 +264,8 @@ namespace SmartTukTukSystem.Forms
             this.Controls.Add(this.txtMechanicID);
             this.Controls.Add(this.lblMechanicID);
             this.DoubleBuffered = true;
-            this.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Margin = new System.Windows.Forms.Padding(5, 6, 5, 6);
+            this.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.Name = "MechanicForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "MechanicForm";

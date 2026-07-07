@@ -28,14 +28,21 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(CustomerDashboardForm));
             this.lblWelcome = new System.Windows.Forms.Label();
-            this.lblPhone = new System.Windows.Forms.Label();
-            this.lblAddress = new System.Windows.Forms.Label();
+            this.lblPhoneTitle = new System.Windows.Forms.Label();
+            this.lblAddressTitle = new System.Windows.Forms.Label();
             this.dgvVehicles = new System.Windows.Forms.DataGridView();
             this.dgvInvoices = new System.Windows.Forms.DataGridView();
-            this.label1 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
+            this.lblVehicleTitle = new System.Windows.Forms.Label();
+            this.lblInvoicesRitle = new System.Windows.Forms.Label();
             this.btnLogout = new System.Windows.Forms.Button();
+            this.lblAddress = new System.Windows.Forms.Label();
+            this.lblPhone = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.dgvVehicles)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvInvoices)).BeginInit();
             this.SuspendLayout();
@@ -43,97 +50,163 @@
             // lblWelcome
             // 
             this.lblWelcome.AutoSize = true;
+            this.lblWelcome.BackColor = System.Drawing.Color.Transparent;
             this.lblWelcome.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblWelcome.Location = new System.Drawing.Point(106, 73);
+            this.lblWelcome.ForeColor = System.Drawing.Color.White;
+            this.lblWelcome.Location = new System.Drawing.Point(54, 32);
+            this.lblWelcome.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblWelcome.Name = "lblWelcome";
             this.lblWelcome.Size = new System.Drawing.Size(178, 25);
             this.lblWelcome.TabIndex = 0;
             this.lblWelcome.Text = "Welcome,[Name]";
             // 
-            // lblPhone
+            // lblPhoneTitle
             // 
-            this.lblPhone.AutoSize = true;
-            this.lblPhone.Location = new System.Drawing.Point(118, 139);
-            this.lblPhone.Name = "lblPhone";
-            this.lblPhone.Size = new System.Drawing.Size(46, 16);
-            this.lblPhone.TabIndex = 1;
-            this.lblPhone.Text = "Phone";
+            this.lblPhoneTitle.AutoSize = true;
+            this.lblPhoneTitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblPhoneTitle.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblPhoneTitle.ForeColor = System.Drawing.Color.White;
+            this.lblPhoneTitle.Location = new System.Drawing.Point(55, 93);
+            this.lblPhoneTitle.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblPhoneTitle.Name = "lblPhoneTitle";
+            this.lblPhoneTitle.Size = new System.Drawing.Size(69, 23);
+            this.lblPhoneTitle.TabIndex = 1;
+            this.lblPhoneTitle.Text = "Phone :";
+            this.lblPhoneTitle.Click += new System.EventHandler(this.lblPhone_Click);
             // 
-            // lblAddress
+            // lblAddressTitle
             // 
-            this.lblAddress.AutoSize = true;
-            this.lblAddress.Location = new System.Drawing.Point(118, 175);
-            this.lblAddress.Name = "lblAddress";
-            this.lblAddress.Size = new System.Drawing.Size(58, 16);
-            this.lblAddress.TabIndex = 2;
-            this.lblAddress.Text = "Address";
+            this.lblAddressTitle.AutoSize = true;
+            this.lblAddressTitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblAddressTitle.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblAddressTitle.ForeColor = System.Drawing.Color.White;
+            this.lblAddressTitle.Location = new System.Drawing.Point(55, 129);
+            this.lblAddressTitle.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblAddressTitle.Name = "lblAddressTitle";
+            this.lblAddressTitle.Size = new System.Drawing.Size(84, 23);
+            this.lblAddressTitle.TabIndex = 2;
+            this.lblAddressTitle.Text = "Address :";
+            this.lblAddressTitle.Click += new System.EventHandler(this.lblAddress_Click);
             // 
             // dgvVehicles
             // 
             this.dgvVehicles.AllowUserToAddRows = false;
+            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black;
+            this.dgvVehicles.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            this.dgvVehicles.BackgroundColor = System.Drawing.Color.White;
+            this.dgvVehicles.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.dgvVehicles.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvVehicles.Location = new System.Drawing.Point(111, 247);
+            this.dgvVehicles.Location = new System.Drawing.Point(202, 120);
+            this.dgvVehicles.Margin = new System.Windows.Forms.Padding(4);
             this.dgvVehicles.Name = "dgvVehicles";
             this.dgvVehicles.ReadOnly = true;
             this.dgvVehicles.RowHeadersWidth = 51;
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.Black;
+            this.dgvVehicles.RowsDefaultCellStyle = dataGridViewCellStyle2;
             this.dgvVehicles.RowTemplate.Height = 24;
-            this.dgvVehicles.Size = new System.Drawing.Size(665, 214);
+            this.dgvVehicles.Size = new System.Drawing.Size(491, 180);
             this.dgvVehicles.TabIndex = 3;
             // 
             // dgvInvoices
             // 
             this.dgvInvoices.AllowUserToAddRows = false;
+            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.Black;
+            this.dgvInvoices.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle3;
+            this.dgvInvoices.BackgroundColor = System.Drawing.Color.White;
             this.dgvInvoices.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvInvoices.Location = new System.Drawing.Point(111, 523);
+            this.dgvInvoices.Location = new System.Drawing.Point(202, 331);
+            this.dgvInvoices.Margin = new System.Windows.Forms.Padding(4);
             this.dgvInvoices.Name = "dgvInvoices";
             this.dgvInvoices.ReadOnly = true;
             this.dgvInvoices.RowHeadersWidth = 51;
+            dataGridViewCellStyle4.ForeColor = System.Drawing.Color.Black;
+            this.dgvInvoices.RowsDefaultCellStyle = dataGridViewCellStyle4;
             this.dgvInvoices.RowTemplate.Height = 24;
-            this.dgvInvoices.Size = new System.Drawing.Size(665, 195);
+            this.dgvInvoices.Size = new System.Drawing.Size(491, 180);
             this.dgvInvoices.TabIndex = 4;
+            this.dgvInvoices.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvInvoices_CellContentClick);
             // 
-            // label1
+            // lblVehicleTitle
             // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(111, 225);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(57, 16);
-            this.label1.TabIndex = 5;
-            this.label1.Text = "vehicles";
+            this.lblVehicleTitle.AutoSize = true;
+            this.lblVehicleTitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblVehicleTitle.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblVehicleTitle.ForeColor = System.Drawing.Color.White;
+            this.lblVehicleTitle.Location = new System.Drawing.Point(391, 93);
+            this.lblVehicleTitle.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblVehicleTitle.Name = "lblVehicleTitle";
+            this.lblVehicleTitle.Size = new System.Drawing.Size(103, 23);
+            this.lblVehicleTitle.TabIndex = 5;
+            this.lblVehicleTitle.Text = "My Vehicles";
             // 
-            // label2
+            // lblInvoicesRitle
             // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(111, 501);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(57, 16);
-            this.label2.TabIndex = 6;
-            this.label2.Text = "Invoices";
+            this.lblInvoicesRitle.AutoSize = true;
+            this.lblInvoicesRitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblInvoicesRitle.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblInvoicesRitle.ForeColor = System.Drawing.Color.White;
+            this.lblInvoicesRitle.Location = new System.Drawing.Point(342, 304);
+            this.lblInvoicesRitle.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblInvoicesRitle.Name = "lblInvoicesRitle";
+            this.lblInvoicesRitle.Size = new System.Drawing.Size(193, 23);
+            this.lblInvoicesRitle.TabIndex = 6;
+            this.lblInvoicesRitle.Text = "My Invoices and Status";
             // 
             // btnLogout
             // 
-            this.btnLogout.Location = new System.Drawing.Point(936, 683);
+            this.btnLogout.BackColor = System.Drawing.Color.Transparent;
+            this.btnLogout.FlatAppearance.BorderSize = 3;
+            this.btnLogout.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLogout.ForeColor = System.Drawing.Color.Black;
+            this.btnLogout.Location = new System.Drawing.Point(738, 477);
+            this.btnLogout.Margin = new System.Windows.Forms.Padding(4);
             this.btnLogout.Name = "btnLogout";
-            this.btnLogout.Size = new System.Drawing.Size(111, 35);
+            this.btnLogout.Size = new System.Drawing.Size(80, 34);
             this.btnLogout.TabIndex = 7;
             this.btnLogout.Text = "Logout";
-            this.btnLogout.UseVisualStyleBackColor = true;
+            this.btnLogout.UseVisualStyleBackColor = false;
             this.btnLogout.Click += new System.EventHandler(this.btnLogout_Click);
+            // 
+            // lblAddress
+            // 
+            this.lblAddress.AutoSize = true;
+            this.lblAddress.BackColor = System.Drawing.Color.Transparent;
+            this.lblAddress.Location = new System.Drawing.Point(171, 185);
+            this.lblAddress.Name = "lblAddress";
+            this.lblAddress.Size = new System.Drawing.Size(0, 23);
+            this.lblAddress.TabIndex = 8;
+            // 
+            // lblPhone
+            // 
+            this.lblPhone.AutoSize = true;
+            this.lblPhone.BackColor = System.Drawing.Color.Transparent;
+            this.lblPhone.Location = new System.Drawing.Point(156, 143);
+            this.lblPhone.Name = "lblPhone";
+            this.lblPhone.Size = new System.Drawing.Size(0, 23);
+            this.lblPhone.TabIndex = 9;
             // 
             // CustomerDashboardForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 23F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1069, 745);
+            this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
+            this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.ClientSize = new System.Drawing.Size(882, 553);
+            this.Controls.Add(this.lblPhone);
+            this.Controls.Add(this.lblAddress);
             this.Controls.Add(this.btnLogout);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.label1);
+            this.Controls.Add(this.lblInvoicesRitle);
+            this.Controls.Add(this.lblVehicleTitle);
             this.Controls.Add(this.dgvInvoices);
             this.Controls.Add(this.dgvVehicles);
-            this.Controls.Add(this.lblAddress);
-            this.Controls.Add(this.lblPhone);
+            this.Controls.Add(this.lblAddressTitle);
+            this.Controls.Add(this.lblPhoneTitle);
             this.Controls.Add(this.lblWelcome);
+            this.DoubleBuffered = true;
+            this.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "CustomerDashboardForm";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "CustomerDashboardForm";
             this.Load += new System.EventHandler(this.CustomerDashboardForm_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvVehicles)).EndInit();
@@ -146,12 +219,14 @@
         #endregion
 
         private System.Windows.Forms.Label lblWelcome;
-        private System.Windows.Forms.Label lblPhone;
-        private System.Windows.Forms.Label lblAddress;
+        private System.Windows.Forms.Label lblPhoneTitle;
+        private System.Windows.Forms.Label lblAddressTitle;
         private System.Windows.Forms.DataGridView dgvVehicles;
         private System.Windows.Forms.DataGridView dgvInvoices;
-        private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label lblVehicleTitle;
+        private System.Windows.Forms.Label lblInvoicesRitle;
         private System.Windows.Forms.Button btnLogout;
+        private System.Windows.Forms.Label lblAddress;
+        private System.Windows.Forms.Label lblPhone;
     }
 }

@@ -20,7 +20,6 @@ namespace SmartTukTukSystem.Forms
         {
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(BillingForm));
             this.txtInvoiceID = new System.Windows.Forms.TextBox();
             this.cmbCustomer = new System.Windows.Forms.ComboBox();
@@ -46,6 +45,7 @@ namespace SmartTukTukSystem.Forms
             // 
             // txtInvoiceID
             // 
+            this.txtInvoiceID.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtInvoiceID.Location = new System.Drawing.Point(379, 98);
             this.txtInvoiceID.Name = "txtInvoiceID";
             this.txtInvoiceID.ReadOnly = true;
@@ -55,6 +55,7 @@ namespace SmartTukTukSystem.Forms
             // cmbCustomer
             // 
             this.cmbCustomer.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbCustomer.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbCustomer.Location = new System.Drawing.Point(379, 126);
             this.cmbCustomer.Name = "cmbCustomer";
             this.cmbCustomer.Size = new System.Drawing.Size(200, 31);
@@ -62,6 +63,7 @@ namespace SmartTukTukSystem.Forms
             // 
             // txtServiceCharge
             // 
+            this.txtServiceCharge.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtServiceCharge.Location = new System.Drawing.Point(379, 156);
             this.txtServiceCharge.Name = "txtServiceCharge";
             this.txtServiceCharge.Size = new System.Drawing.Size(200, 30);
@@ -70,6 +72,7 @@ namespace SmartTukTukSystem.Forms
             // 
             // txtPartsCharge
             // 
+            this.txtPartsCharge.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtPartsCharge.Location = new System.Drawing.Point(379, 184);
             this.txtPartsCharge.Name = "txtPartsCharge";
             this.txtPartsCharge.Size = new System.Drawing.Size(200, 30);
@@ -78,6 +81,7 @@ namespace SmartTukTukSystem.Forms
             // 
             // txtTotalAmount
             // 
+            this.txtTotalAmount.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtTotalAmount.Location = new System.Drawing.Point(379, 216);
             this.txtTotalAmount.Name = "txtTotalAmount";
             this.txtTotalAmount.ReadOnly = true;
@@ -159,19 +163,11 @@ namespace SmartTukTukSystem.Forms
             this.dgvInvoices.BackgroundColor = System.Drawing.Color.White;
             this.dgvInvoices.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.dgvInvoices.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvInvoices.DefaultCellStyle = dataGridViewCellStyle2;
             this.dgvInvoices.Location = new System.Drawing.Point(147, 355);
             this.dgvInvoices.Name = "dgvInvoices";
             this.dgvInvoices.RowHeadersWidth = 51;
-            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.Black;
-            this.dgvInvoices.RowsDefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.Black;
+            this.dgvInvoices.RowsDefaultCellStyle = dataGridViewCellStyle2;
             this.dgvInvoices.Size = new System.Drawing.Size(574, 150);
             this.dgvInvoices.TabIndex = 10;
             this.dgvInvoices.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvInvoices_CellClick);
@@ -223,6 +219,7 @@ namespace SmartTukTukSystem.Forms
             // 
             // dtpInvoiceDate
             // 
+            this.dtpInvoiceDate.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.dtpInvoiceDate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
             this.dtpInvoiceDate.Location = new System.Drawing.Point(379, 252);
             this.dtpInvoiceDate.Name = "dtpInvoiceDate";
