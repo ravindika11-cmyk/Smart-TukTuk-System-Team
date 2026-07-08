@@ -273,5 +273,10 @@ namespace SmartTukTukSystem.Forms
                 dtpInvoiceDate.Value = Convert.ToDateTime(row.Cells["InvoiceDate"].Value);
             }
         }
+
+        private void dgvInvoices_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
     }
 }
