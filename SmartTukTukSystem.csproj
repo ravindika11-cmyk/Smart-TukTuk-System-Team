@@ -182,4 +182,9 @@
     <None Include="frontend\Resources\customer_login_background.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <ItemGroup>
+    <EmbeddedResource Include="frontend\Resources\staff_login_art.jpg">
+      <LogicalName>SmartTukTukSystem.staff_login_art.jpg</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
 </Project>

@@ -11,6 +11,15 @@ namespace SmartTukTukSystem
         public LoginForm()
         {
             InitializeComponent();
+            using (var stream = typeof(LoginForm).Assembly.GetManifestResourceStream("SmartTukTukSystem.staff_login_art.jpg"))
+            {
+                if (stream != null)
+                {
+                    using (var image = System.Drawing.Image.FromStream(stream))
+                        artwork.Image = new System.Drawing.Bitmap(image);
+                }
+            }
+            showPassword.CheckedChanged += (sender, args) => txtPassword.UseSystemPasswordChar = !showPassword.Checked;
         }
 
         private void btnLogin_Click(object sender, EventArgs e)
