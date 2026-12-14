@@ -49,9 +49,9 @@ namespace SmartTukTukSystem.Forms
                     reader.Close();
                 }
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                MessageBox.Show(ex.Message);
+                MessageBox.Show("An error occurred. Please try again or contact support.");
             }
         }
 
@@ -74,9 +74,9 @@ namespace SmartTukTukSystem.Forms
                     dgvVehicles.DataSource = dt;
                 }
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                MessageBox.Show(ex.Message);
+                MessageBox.Show("An error occurred. Please try again or contact support.");
             }
         }
 
@@ -100,9 +100,9 @@ namespace SmartTukTukSystem.Forms
                     dgvInvoices.DataSource = dt;
                 }
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                MessageBox.Show(ex.Message);
+                MessageBox.Show("An error occurred. Please try again or contact support.");
             }
         }
 
