@@ -34,9 +34,9 @@ namespace SmartTukTukSystem.Forms
                     dgvCustomers.DataSource = dt;
                 }
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                MessageBox.Show(ex.Message);
+                MessageBox.Show("An error occurred. Please try again or contact support.");
             }
         }
 
@@ -61,9 +61,9 @@ namespace SmartTukTukSystem.Forms
                     ClearFields();
                 }
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                MessageBox.Show(ex.Message);
+                MessageBox.Show("An error occurred. Please try again or contact support.");
             }
         }
 
@@ -95,9 +95,9 @@ namespace SmartTukTukSystem.Forms
                     ClearFields();
                 }
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                MessageBox.Show(ex.Message);
+                MessageBox.Show("An error occurred. Please try again or contact support.");
             }
         }
 
@@ -130,9 +130,9 @@ namespace SmartTukTukSystem.Forms
                     }
                 }
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                MessageBox.Show(ex.Message);
+                MessageBox.Show("An error occurred. Please try again or contact support.");
             }
         }
 
@@ -155,9 +155,9 @@ namespace SmartTukTukSystem.Forms
                     dgvCustomers.DataSource = dt;
                 }
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                MessageBox.Show(ex.Message);
+                MessageBox.Show("An error occurred. Please try again or contact support.");
             }
         }
 
