@@ -27,7 +27,7 @@ namespace SmartTukTukSystem.Forms
                 using (SqlConnection con = db.GetConnection())
                 {
                     con.Open();
-                    string query = "SELECT * FROM Customers";
+                    string query = "SELECT CustomerID, CustomerName, Phone, Address, Username FROM Customers";
                     SqlDataAdapter da = new SqlDataAdapter(query, con);
                     DataTable dt = new DataTable();
                     da.Fill(dt);
@@ -145,7 +145,7 @@ namespace SmartTukTukSystem.Forms
                 using (SqlConnection con = db.GetConnection())
                 {
                     con.Open();
-                    string query = "SELECT * FROM Customers WHERE CustomerName LIKE @name";
+                    string query = "SELECT CustomerID, CustomerName, Phone, Address, Username FROM Customers WHERE CustomerName LIKE @name";
                     SqlCommand cmd = new SqlCommand(query, con);
                     cmd.Parameters.AddWithValue("@name", "%" + txtName.Text + "%");
 
