@@ -1,210 +1,80 @@
-﻿namespace SmartTukTukSystem.Forms
+using System.Drawing;
+using System.Windows.Forms;
+namespace SmartTukTukSystem.Forms
 {
     partial class DashboardForm
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
-        private System.ComponentModel.IContainer components = null;
-
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        private System.ComponentModel.IContainer components;
+        private Label lblTitle, label1;
+        private Button btnCustomers, btnVehicles, btnMechanics, btnBreakdowns, btnInventory, btnBilling, button1;
         protected override void Dispose(bool disposing)
         {
-            if (disposing && (components != null))
-            {
-                components.Dispose();
-            }
+            if (disposing && components != null) components.Dispose();
             base.Dispose(disposing);
         }
-
-        #region Windows Form Designer generated code
-
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(DashboardForm));
-            this.lblTitle = new System.Windows.Forms.Label();
-            this.btnCustomers = new System.Windows.Forms.Button();
-            this.btnVehicles = new System.Windows.Forms.Button();
-            this.btnMechanics = new System.Windows.Forms.Button();
-            this.btnBreakdowns = new System.Windows.Forms.Button();
-            this.btnInventory = new System.Windows.Forms.Button();
-            this.btnBilling = new System.Windows.Forms.Button();
-            this.label1 = new System.Windows.Forms.Label();
-            this.button1 = new System.Windows.Forms.Button();
-            this.SuspendLayout();
-            // 
-            // lblTitle
-            // 
-            this.lblTitle.AutoSize = true;
-            this.lblTitle.BackColor = System.Drawing.Color.Transparent;
-            this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTitle.ForeColor = System.Drawing.SystemColors.Control;
-            this.lblTitle.Location = new System.Drawing.Point(326, 20);
-            this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(432, 23);
-            this.lblTitle.TabIndex = 0;
-            this.lblTitle.Text = "Smart Tuk-Tuk Service System - Logged in as Admin";
-            // 
-            // btnCustomers
-            // 
-            this.btnCustomers.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
-            this.btnCustomers.FlatAppearance.BorderSize = 0;
-            this.btnCustomers.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnCustomers.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnCustomers.ForeColor = System.Drawing.Color.White;
-            this.btnCustomers.Location = new System.Drawing.Point(194, 232);
-            this.btnCustomers.Name = "btnCustomers";
-            this.btnCustomers.Size = new System.Drawing.Size(160, 70);
-            this.btnCustomers.TabIndex = 1;
-            this.btnCustomers.Text = "Customers";
-            this.btnCustomers.UseVisualStyleBackColor = false;
-            this.btnCustomers.Click += new System.EventHandler(this.btnCustomers_Click);
-            // 
-            // btnVehicles
-            // 
-            this.btnVehicles.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(64)))), ((int)(((byte)(0)))));
-            this.btnVehicles.FlatAppearance.BorderSize = 0;
-            this.btnVehicles.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnVehicles.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnVehicles.ForeColor = System.Drawing.Color.White;
-            this.btnVehicles.Location = new System.Drawing.Point(522, 232);
-            this.btnVehicles.Name = "btnVehicles";
-            this.btnVehicles.Size = new System.Drawing.Size(160, 70);
-            this.btnVehicles.TabIndex = 2;
-            this.btnVehicles.Text = "Vehicles";
-            this.btnVehicles.UseVisualStyleBackColor = false;
-            this.btnVehicles.Click += new System.EventHandler(this.btnVehicles_Click);
-            // 
-            // btnMechanics
-            // 
-            this.btnMechanics.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
-            this.btnMechanics.FlatAppearance.BorderSize = 0;
-            this.btnMechanics.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnMechanics.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnMechanics.ForeColor = System.Drawing.Color.White;
-            this.btnMechanics.Location = new System.Drawing.Point(356, 146);
-            this.btnMechanics.Name = "btnMechanics";
-            this.btnMechanics.Size = new System.Drawing.Size(160, 70);
-            this.btnMechanics.TabIndex = 3;
-            this.btnMechanics.Text = "Mechanics";
-            this.btnMechanics.UseVisualStyleBackColor = false;
-            this.btnMechanics.Click += new System.EventHandler(this.btnMechanics_Click);
-            // 
-            // btnBreakdowns
-            // 
-            this.btnBreakdowns.BackColor = System.Drawing.Color.Crimson;
-            this.btnBreakdowns.FlatAppearance.BorderSize = 0;
-            this.btnBreakdowns.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnBreakdowns.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnBreakdowns.ForeColor = System.Drawing.Color.White;
-            this.btnBreakdowns.Location = new System.Drawing.Point(194, 322);
-            this.btnBreakdowns.Name = "btnBreakdowns";
-            this.btnBreakdowns.Size = new System.Drawing.Size(160, 70);
-            this.btnBreakdowns.TabIndex = 4;
-            this.btnBreakdowns.Text = "Breakdowns";
-            this.btnBreakdowns.UseVisualStyleBackColor = false;
-            this.btnBreakdowns.Click += new System.EventHandler(this.btnBreakdowns_Click);
-            // 
-            // btnInventory
-            // 
-            this.btnInventory.BackColor = System.Drawing.Color.CadetBlue;
-            this.btnInventory.FlatAppearance.BorderSize = 0;
-            this.btnInventory.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnInventory.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnInventory.ForeColor = System.Drawing.Color.White;
-            this.btnInventory.Location = new System.Drawing.Point(356, 409);
-            this.btnInventory.Name = "btnInventory";
-            this.btnInventory.Size = new System.Drawing.Size(160, 70);
-            this.btnInventory.TabIndex = 5;
-            this.btnInventory.Text = "Inventory";
-            this.btnInventory.UseVisualStyleBackColor = false;
-            this.btnInventory.Click += new System.EventHandler(this.btnInventory_Click);
-            // 
-            // btnBilling
-            // 
-            this.btnBilling.BackColor = System.Drawing.SystemColors.Highlight;
-            this.btnBilling.FlatAppearance.BorderSize = 0;
-            this.btnBilling.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnBilling.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnBilling.ForeColor = System.Drawing.Color.White;
-            this.btnBilling.Location = new System.Drawing.Point(522, 322);
-            this.btnBilling.Name = "btnBilling";
-            this.btnBilling.Size = new System.Drawing.Size(160, 70);
-            this.btnBilling.TabIndex = 6;
-            this.btnBilling.Text = "Billing";
-            this.btnBilling.UseVisualStyleBackColor = false;
-            this.btnBilling.Click += new System.EventHandler(this.btnBilling_Click);
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.BackColor = System.Drawing.Color.Transparent;
-            this.label1.Font = new System.Drawing.Font("Segoe UI", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.White;
-            this.label1.Location = new System.Drawing.Point(66, 123);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(130, 31);
-            this.label1.TabIndex = 8;
-            this.label1.Text = "Dashboard";
-            // 
-            // button1
-            // 
-            this.button1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(61)))), ((int)(((byte)(47)))), ((int)(((byte)(140)))));
-            this.button1.FlatAppearance.BorderColor = System.Drawing.Color.Black;
-            this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button1.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.ForeColor = System.Drawing.SystemColors.Control;
-            this.button1.Location = new System.Drawing.Point(699, 469);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(94, 36);
-            this.button1.TabIndex = 9;
-            this.button1.Text = "Logout";
-            this.button1.UseVisualStyleBackColor = false;
-            this.button1.Click += new System.EventHandler(this.btnLogout_Click);
-            // 
-            // DashboardForm
-            // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
-            this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(882, 553);
-            this.Controls.Add(this.button1);
-            this.Controls.Add(this.label1);
-            this.Controls.Add(this.btnBilling);
-            this.Controls.Add(this.btnInventory);
-            this.Controls.Add(this.btnBreakdowns);
-            this.Controls.Add(this.btnMechanics);
-            this.Controls.Add(this.btnVehicles);
-            this.Controls.Add(this.btnCustomers);
-            this.Controls.Add(this.lblTitle);
-            this.Name = "DashboardForm";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "DashboardForm";
-            this.Load += new System.EventHandler(this.DashboardForm_Load);
-            this.ResumeLayout(false);
-            this.PerformLayout();
-
+            SuspendLayout();
+            AutoScaleDimensions = new SizeF(96F,96F);
+            AutoScaleMode = AutoScaleMode.Dpi;
+            ClientSize = new Size(1120,650);
+            MinimumSize = new Size(1000,650);
+            BackColor = Color.FromArgb(11,23,38);
+            ForeColor = Color.White;
+            Font = new Font("Segoe UI",10F);
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Smart TukTuk | Dashboard";
+            Name = "DashboardForm";
+            var sidebar = new Panel { Dock = DockStyle.Left, Width = 235, BackColor = Color.FromArgb(22,38,56) };
+            sidebar.Controls.Add(new Label { Text = "SMART TUKTUK", Location = new Point(20,30), AutoSize = true, Font = new Font("Segoe UI",17F,FontStyle.Bold), ForeColor = Color.FromArgb(255,145,0) });
+            sidebar.Controls.Add(new Label { Text = "Service & Breakdown", Location = new Point(20,68), AutoSize = true, ForeColor = Color.FromArgb(173,188,205), UseMnemonic = false });
+            sidebar.Controls.Add(new Label { Text = "WORKSPACE", Location = new Point(20,130), AutoSize = true, ForeColor = Color.FromArgb(173,188,205) });
+            sidebar.Controls.Add(new Label { Text = "  Dashboard", Location = new Point(12,160), Size = new Size(210,46), TextAlign = ContentAlignment.MiddleLeft, BackColor = Color.FromArgb(255,145,0), ForeColor = Color.FromArgb(11,23,38), Font = new Font("Segoe UI",12F,FontStyle.Bold) });
+            button1 = new Button { Text = "Sign out", Location = new Point(20,570), Size = new Size(195,42), Anchor = AnchorStyles.Left | AnchorStyles.Bottom, FlatStyle = FlatStyle.Flat, ForeColor = Color.White, Cursor = Cursors.Hand };
+            button1.Click += btnLogout_Click;
+            sidebar.Controls.Add(button1);
+            var body = new Panel { Dock = DockStyle.Fill, Padding = new Padding(28), AutoScroll = true };
+            label1 = new Label { Text = "Dashboard", Location = new Point(28,25), AutoSize = true, Font = new Font("Segoe UI",28F,FontStyle.Bold) };
+            lblTitle = new Label { Location = new Point(30,86), AutoSize = true, ForeColor = Color.FromArgb(173,188,205) };
+            body.Controls.Add(label1);
+            body.Controls.Add(lblTitle);
+            body.Controls.Add(new Label { Text = "Management modules", Location = new Point(30,150), AutoSize = true, Font = new Font("Segoe UI",16F,FontStyle.Bold) });
+            var modules = new FlowLayoutPanel { Location = new Point(28,195), Size = new Size(810,410), Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right | AnchorStyles.Bottom, AutoScroll = true };
+            btnCustomers = new Button { Name = "btnCustomers", Text = "Customers\r\n\r\nManage customer records   →", Size = new Size(250,145), Margin = new Padding(0,0,15,15), BackColor = Color.FromArgb(22,38,56), ForeColor = Color.White, FlatStyle = FlatStyle.Flat, Font = new Font("Segoe UI",12F,FontStyle.Bold), TextAlign = ContentAlignment.MiddleLeft, Padding = new Padding(14), Cursor = Cursors.Hand, UseVisualStyleBackColor = false };
+            btnCustomers.FlatAppearance.BorderColor = Color.FromArgb(71,85,105);
+            btnCustomers.FlatAppearance.MouseOverBackColor = Color.FromArgb(44,59,77);
+            btnCustomers.Click += btnCustomers_Click;
+            modules.Controls.Add(btnCustomers);
+            btnVehicles = new Button { Name = "btnVehicles", Text = "Vehicles\r\n\r\nManage registered vehicles   →", Size = new Size(250,145), Margin = new Padding(0,0,15,15), BackColor = Color.FromArgb(22,38,56), ForeColor = Color.White, FlatStyle = FlatStyle.Flat, Font = new Font("Segoe UI",12F,FontStyle.Bold), TextAlign = ContentAlignment.MiddleLeft, Padding = new Padding(14), Cursor = Cursors.Hand, UseVisualStyleBackColor = false };
+            btnVehicles.FlatAppearance.BorderColor = Color.FromArgb(71,85,105);
+            btnVehicles.FlatAppearance.MouseOverBackColor = Color.FromArgb(44,59,77);
+            btnVehicles.Click += btnVehicles_Click;
+            modules.Controls.Add(btnVehicles);
+            btnMechanics = new Button { Name = "btnMechanics", Text = "Mechanics\r\n\r\nManage workshop staff   →", Size = new Size(250,145), Margin = new Padding(0,0,15,15), BackColor = Color.FromArgb(22,38,56), ForeColor = Color.White, FlatStyle = FlatStyle.Flat, Font = new Font("Segoe UI",12F,FontStyle.Bold), TextAlign = ContentAlignment.MiddleLeft, Padding = new Padding(14), Cursor = Cursors.Hand, UseVisualStyleBackColor = false };
+            btnMechanics.FlatAppearance.BorderColor = Color.FromArgb(71,85,105);
+            btnMechanics.FlatAppearance.MouseOverBackColor = Color.FromArgb(44,59,77);
+            btnMechanics.Click += btnMechanics_Click;
+            modules.Controls.Add(btnMechanics);
+            btnBreakdowns = new Button { Name = "btnBreakdowns", Text = "Breakdowns\r\n\r\nManage breakdown requests   →", Size = new Size(250,145), Margin = new Padding(0,0,15,15), BackColor = Color.FromArgb(22,38,56), ForeColor = Color.White, FlatStyle = FlatStyle.Flat, Font = new Font("Segoe UI",12F,FontStyle.Bold), TextAlign = ContentAlignment.MiddleLeft, Padding = new Padding(14), Cursor = Cursors.Hand, UseVisualStyleBackColor = false };
+            btnBreakdowns.FlatAppearance.BorderColor = Color.FromArgb(71,85,105);
+            btnBreakdowns.FlatAppearance.MouseOverBackColor = Color.FromArgb(44,59,77);
+            btnBreakdowns.Click += btnBreakdowns_Click;
+            modules.Controls.Add(btnBreakdowns);
+            btnInventory = new Button { Name = "btnInventory", Text = "Inventory\r\n\r\nManage parts and stock   →", Size = new Size(250,145), Margin = new Padding(0,0,15,15), BackColor = Color.FromArgb(22,38,56), ForeColor = Color.White, FlatStyle = FlatStyle.Flat, Font = new Font("Segoe UI",12F,FontStyle.Bold), TextAlign = ContentAlignment.MiddleLeft, Padding = new Padding(14), Cursor = Cursors.Hand, UseVisualStyleBackColor = false };
+            btnInventory.FlatAppearance.BorderColor = Color.FromArgb(71,85,105);
+            btnInventory.FlatAppearance.MouseOverBackColor = Color.FromArgb(44,59,77);
+            btnInventory.Click += btnInventory_Click;
+            modules.Controls.Add(btnInventory);
+            btnBilling = new Button { Name = "btnBilling", Text = "Billing\r\n\r\nManage invoices   →", Size = new Size(250,145), Margin = new Padding(0,0,15,15), BackColor = Color.FromArgb(22,38,56), ForeColor = Color.White, FlatStyle = FlatStyle.Flat, Font = new Font("Segoe UI",12F,FontStyle.Bold), TextAlign = ContentAlignment.MiddleLeft, Padding = new Padding(14), Cursor = Cursors.Hand, UseVisualStyleBackColor = false };
+            btnBilling.FlatAppearance.BorderColor = Color.FromArgb(71,85,105);
+            btnBilling.FlatAppearance.MouseOverBackColor = Color.FromArgb(44,59,77);
+            btnBilling.Click += btnBilling_Click;
+            modules.Controls.Add(btnBilling);
+            body.Controls.Add(modules);
+            Controls.Add(body);
+            Controls.Add(sidebar);
+            Load += DashboardForm_Load;
+            ResumeLayout(false);
         }
-
-        #endregion
-
-        private System.Windows.Forms.Label lblTitle;
-        private System.Windows.Forms.Button btnCustomers;
-        private System.Windows.Forms.Button btnVehicles;
-        private System.Windows.Forms.Button btnMechanics;
-        private System.Windows.Forms.Button btnBreakdowns;
-        private System.Windows.Forms.Button btnInventory;
-        private System.Windows.Forms.Button btnBilling;
-        private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Button button1;
     }
 }
