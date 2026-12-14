@@ -46,113 +46,113 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Classes\Customer.cs" />
-    <Compile Include="Classes\InventoryItem.cs" />
-    <Compile Include="Classes\Invoice.cs" />
-    <Compile Include="Classes\Mechanic.cs" />
-    <Compile Include="Classes\Ticket.cs" />
-    <Compile Include="Classes\User.cs" />
-    <Compile Include="Classes\Vehicle.cs" />
-    <Compile Include="Database\DBConnection.cs" />
-    <Compile Include="Forms\BillingForm.cs">
+    <Compile Include="backend\Classes\Customer.cs" />
+    <Compile Include="backend\Classes\InventoryItem.cs" />
+    <Compile Include="backend\Classes\Invoice.cs" />
+    <Compile Include="backend\Classes\Mechanic.cs" />
+    <Compile Include="backend\Classes\Ticket.cs" />
+    <Compile Include="backend\Classes\User.cs" />
+    <Compile Include="backend\Classes\Vehicle.cs" />
+    <Compile Include="database\DBConnection.cs" />
+    <Compile Include="frontend\Forms\BillingForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\BillingForm.Designer.cs">
+    <Compile Include="frontend\Forms\BillingForm.Designer.cs">
       <DependentUpon>BillingForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\BreakdownForm.cs">
+    <Compile Include="frontend\Forms\BreakdownForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\BreakdownForm.Designer.cs">
+    <Compile Include="frontend\Forms\BreakdownForm.Designer.cs">
       <DependentUpon>BreakdownForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\CustomerDashboardForm.cs">
+    <Compile Include="frontend\Forms\CustomerDashboardForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\CustomerDashboardForm.Designer.cs">
+    <Compile Include="frontend\Forms\CustomerDashboardForm.Designer.cs">
       <DependentUpon>CustomerDashboardForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\CustomerForm.cs">
+    <Compile Include="frontend\Forms\CustomerForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\CustomerForm.Designer.cs">
+    <Compile Include="frontend\Forms\CustomerForm.Designer.cs">
       <DependentUpon>CustomerForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\CustomerLoginForm.cs">
+    <Compile Include="frontend\Forms\CustomerLoginForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\CustomerLoginForm.Designer.cs">
+    <Compile Include="frontend\Forms\CustomerLoginForm.Designer.cs">
       <DependentUpon>CustomerLoginForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\CustomerRegisterForm.cs">
+    <Compile Include="frontend\Forms\CustomerRegisterForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\CustomerRegisterForm.Designer.cs">
+    <Compile Include="frontend\Forms\CustomerRegisterForm.Designer.cs">
       <DependentUpon>CustomerRegisterForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\DashboardForm.cs">
+    <Compile Include="frontend\Forms\DashboardForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\DashboardForm.Designer.cs">
+    <Compile Include="frontend\Forms\DashboardForm.Designer.cs">
       <DependentUpon>DashboardForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\InventoryForm.cs">
+    <Compile Include="frontend\Forms\InventoryForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\InventoryForm.Designer.cs">
+    <Compile Include="frontend\Forms\InventoryForm.Designer.cs">
       <DependentUpon>InventoryForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\LoginForm.cs">
+    <Compile Include="frontend\Forms\LoginForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\LoginForm.Designer.cs">
+    <Compile Include="frontend\Forms\LoginForm.Designer.cs">
       <DependentUpon>LoginForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\MechanicForm.cs">
+    <Compile Include="frontend\Forms\MechanicForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\MechanicForm.Designer.cs">
+    <Compile Include="frontend\Forms\MechanicForm.Designer.cs">
       <DependentUpon>MechanicForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\VehicleForm.cs">
+    <Compile Include="frontend\Forms\VehicleForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\VehicleForm.Designer.cs">
+    <Compile Include="frontend\Forms\VehicleForm.Designer.cs">
       <DependentUpon>VehicleForm.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="Forms\CustomerDashboardForm.resx">
+    <EmbeddedResource Include="frontend\Forms\CustomerDashboardForm.resx">
       <DependentUpon>CustomerDashboardForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\CustomerRegisterForm.resx">
+    <EmbeddedResource Include="frontend\Forms\CustomerRegisterForm.resx">
       <DependentUpon>CustomerRegisterForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\CustomerForm.resx">
+    <EmbeddedResource Include="frontend\Forms\CustomerForm.resx">
       <DependentUpon>CustomerForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\BillingForm.resx">
+    <EmbeddedResource Include="frontend\Forms\BillingForm.resx">
       <DependentUpon>BillingForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\BreakdownForm.resx">
+    <EmbeddedResource Include="frontend\Forms\BreakdownForm.resx">
       <DependentUpon>BreakdownForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\CustomerLoginForm.resx">
+    <EmbeddedResource Include="frontend\Forms\CustomerLoginForm.resx">
       <DependentUpon>CustomerLoginForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\DashboardForm.resx">
+    <EmbeddedResource Include="frontend\Forms\DashboardForm.resx">
       <DependentUpon>DashboardForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\InventoryForm.resx">
+    <EmbeddedResource Include="frontend\Forms\InventoryForm.resx">
       <DependentUpon>InventoryForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\LoginForm.resx">
+    <EmbeddedResource Include="frontend\Forms\LoginForm.resx">
       <DependentUpon>LoginForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\MechanicForm.resx">
+    <EmbeddedResource Include="frontend\Forms\MechanicForm.resx">
       <DependentUpon>MechanicForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\VehicleForm.resx">
+    <EmbeddedResource Include="frontend\Forms\VehicleForm.resx">
       <DependentUpon>VehicleForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
@@ -179,7 +179,7 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\customer_login_background.png" />
+    <None Include="frontend\Resources\customer_login_background.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
