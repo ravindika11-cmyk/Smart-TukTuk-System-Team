@@ -22,23 +22,24 @@ namespace SmartTukTukSystem.Forms
    side.RowStyles.Add(new RowStyle(SizeType.Absolute,100)); side.RowStyles.Add(new RowStyle(SizeType.Absolute,48)); side.RowStyles.Add(new RowStyle(SizeType.Percent,100)); side.RowStyles.Add(new RowStyle(SizeType.Absolute,50));
    side.Controls.Add(new Label { Text="SMART TUKTUK\r\nCUSTOMER PORTAL",Dock=DockStyle.Fill,Font=new Font("Segoe UI",14F,FontStyle.Bold),ForeColor=Color.FromArgb(255,145,0),TextAlign=ContentAlignment.MiddleLeft },0,0);
    side.Controls.Add(new Label { Text="  MY DASHBOARD",Dock=DockStyle.Fill,BackColor=Color.FromArgb(255,145,0),ForeColor=Color.FromArgb(11,23,38),TextAlign=ContentAlignment.MiddleLeft,Font=new Font("Segoe UI",11F,FontStyle.Bold) },0,1);
-   var profile=new FlowLayoutPanel { Dock=DockStyle.Fill,FlowDirection=FlowDirection.TopDown,WrapContents=false,AutoScroll=true,Padding=new Padding(3,20,0,0) };
+   var profile=new FlowLayoutPanel { Dock=DockStyle.Fill,FlowDirection=FlowDirection.TopDown,WrapContents=false,AutoScroll=true,Padding=new Padding(10,14,8,10),BackColor=Color.FromArgb(30,48,67),Margin=new Padding(3,16,3,16) };
+   profile.Controls.Add(new Label { Text="\uE77B",Font=new Font("Segoe MDL2 Assets",30F),ForeColor=Color.FromArgb(255,145,0),Size=new Size(150,56),TextAlign=ContentAlignment.MiddleCenter });
    profile.Controls.Add(new Label { Text="MY PROFILE",AutoSize=true,ForeColor=Color.FromArgb(255,145,0),Font=new Font("Segoe UI",11F,FontStyle.Bold) });
    lblPhone=new Label { Text="Phone",AutoSize=true,Margin=new Padding(3,20,3,4),ForeColor=Color.FromArgb(173,188,205) };
-   lblPhoneTitle=new Label { Text="—",AutoSize=true,MaximumSize=new Size(175,0) }; lblPhoneTitle.Click+=lblPhone_Click;
+   lblPhoneTitle=new Label { Text="—",AutoSize=true,MaximumSize=new Size(150,0) }; lblPhoneTitle.Click+=lblPhone_Click;
    lblAddress=new Label { Text="Address",AutoSize=true,Margin=new Padding(3,20,3,4),ForeColor=Color.FromArgb(173,188,205) };
-   lblAddressTitle=new Label { Text="—",AutoSize=true,MaximumSize=new Size(175,0) }; lblAddressTitle.Click+=lblAddress_Click;
+   lblAddressTitle=new Label { Text="—",AutoSize=true,MaximumSize=new Size(150,0) }; lblAddressTitle.Click+=lblAddress_Click;
    profile.Controls.AddRange(new Control[]{lblPhone,lblPhoneTitle,lblAddress,lblAddressTitle}); side.Controls.Add(profile,0,2);
    btnLogout=new Button { Text="Sign out",Dock=DockStyle.Fill,FlatStyle=FlatStyle.Flat,Cursor=Cursors.Hand }; btnLogout.Click+=btnLogout_Click; side.Controls.Add(btnLogout,0,3);
    var body=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=1,RowCount=5,Padding=new Padding(24),Margin=new Padding(0) };
-   body.RowStyles.Add(new RowStyle(SizeType.Absolute,76)); body.RowStyles.Add(new RowStyle(SizeType.Absolute,112)); body.RowStyles.Add(new RowStyle(SizeType.Absolute,88)); body.RowStyles.Add(new RowStyle(SizeType.Percent,44)); body.RowStyles.Add(new RowStyle(SizeType.Percent,56));
+   body.RowStyles.Add(new RowStyle(SizeType.Absolute,76)); body.RowStyles.Add(new RowStyle(SizeType.Absolute,132)); body.RowStyles.Add(new RowStyle(SizeType.Absolute,88)); body.RowStyles.Add(new RowStyle(SizeType.Percent,44)); body.RowStyles.Add(new RowStyle(SizeType.Percent,56));
    var header=new Panel { Dock=DockStyle.Fill };
    lblWelcome=new Label { Text="Welcome",Font=new Font("Segoe UI",24F,FontStyle.Bold),Dock=DockStyle.Top,Height=42,AutoEllipsis=true,UseMnemonic=false };
    header.Controls.Add(new Label { Text="Your vehicles and service invoices, in one place.",Dock=DockStyle.Bottom,Height=25,ForeColor=Color.FromArgb(173,188,205) }); header.Controls.Add(lblWelcome); body.Controls.Add(header,0,0);
    var banner=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=2,RowCount=1,BackColor=Color.FromArgb(22,38,56),Margin=new Padding(0,0,0,12) };
-   banner.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,58)); banner.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,42));
+   banner.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,52)); banner.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,48));
    banner.Controls.Add(new Label { Text="Your journey. Our care.\r\nManage. Maintain. Move forward.",Dock=DockStyle.Fill,Padding=new Padding(15),TextAlign=ContentAlignment.MiddleLeft,Font=new Font("Segoe UI",14F,FontStyle.Bold) },0,0);
-   var art=new PictureBox { Dock=DockStyle.Fill,SizeMode=PictureBoxSizeMode.Zoom };
+   var art=new PictureBox { Dock=DockStyle.Fill,SizeMode=PictureBoxSizeMode.Zoom,Margin=new Padding(0) };
    using(var stream=typeof(CustomerDashboardForm).Assembly.GetManifestResourceStream("SmartTukTukSystem.staff_login_art.jpg")) { if(stream!=null) using(var img=Image.FromStream(stream)) using(var bmp=new Bitmap(img)) art.Image=bmp.Clone(new Rectangle(0,img.Height/2,img.Width,img.Height-img.Height/2),System.Drawing.Imaging.PixelFormat.Format32bppArgb); }
    art.Disposed+=(sender,args)=>{if(art.Image!=null) art.Image.Dispose();}; banner.Controls.Add(art,1,0); body.Controls.Add(banner,0,1);
    lblVehicleTitle=new Label { Text="My Vehicles",Dock=DockStyle.Fill,Font=new Font("Segoe UI",14F,FontStyle.Bold),TextAlign=ContentAlignment.MiddleLeft };
@@ -62,12 +63,14 @@ namespace SmartTukTukSystem.Forms
    var card=new Panel { Dock=DockStyle.Fill,BackColor=Color.FromArgb(22,38,56),Margin=new Padding(0,0,8,0) };
    card.Controls.Add(new Label { Text=title,Location=new Point(14,9),AutoSize=true,ForeColor=Color.FromArgb(173,188,205) });
    var count=new Label { Text="—",Location=new Point(14,29),AutoSize=true,Font=new Font("Segoe UI",21F,FontStyle.Bold),ForeColor=Color.FromArgb(255,145,0) };
+   var glyph=new Label { Text=column==0?"\uE804":"\uE8C7",Font=new Font("Segoe MDL2 Assets",26F),ForeColor=Color.FromArgb(255,145,0),Size=new Size(55,55),TextAlign=ContentAlignment.MiddleCenter,Anchor=AnchorStyles.Top|AnchorStyles.Right }; card.Controls.Add(glyph); card.Resize+=(sender,args)=>glyph.Location=new Point(System.Math.Max(0,card.ClientSize.Width-68),10); glyph.Location=new Point(System.Math.Max(0,card.ClientSize.Width-68),10);
    card.Controls.Add(count); parent.Controls.Add(card,column,0); return count;
   }
   private void EmptyMessage(DataGridView grid,string message) {
    grid.Paint+=(sender,args)=>{
     if(grid.DataSource==null || grid.Rows.Count!=0) return;
     var area=new Rectangle(0,grid.ColumnHeadersHeight,grid.ClientSize.Width,System.Math.Max(0,grid.ClientSize.Height-grid.ColumnHeadersHeight));
+    if(area.Height>=62) { using(var iconFont=new Font("Segoe MDL2 Assets",20F)) TextRenderer.DrawText(args.Graphics,grid==dgvVehicles?"\uE804":"\uE8C7",iconFont,new Rectangle(0,area.Y,area.Width,area.Height/2),Color.FromArgb(255,145,0),TextFormatFlags.HorizontalCenter|TextFormatFlags.Bottom); area.Y+=area.Height/2; area.Height-=area.Height/2; }
     TextRenderer.DrawText(args.Graphics,message,grid.Font,area,Color.FromArgb(173,188,205),TextFormatFlags.HorizontalCenter|TextFormatFlags.VerticalCenter);
    };
    grid.DataBindingComplete+=(sender,args)=>grid.Invalidate();
