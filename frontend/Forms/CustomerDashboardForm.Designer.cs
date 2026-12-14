@@ -1,232 +1,64 @@
-﻿namespace SmartTukTukSystem.Forms
+using System.Drawing;
+using System.Windows.Forms;
+namespace SmartTukTukSystem.Forms
 {
-    partial class CustomerDashboardForm
-    {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
-        private System.ComponentModel.IContainer components = null;
-
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
-        protected override void Dispose(bool disposing)
-        {
-            if (disposing && (components != null))
-            {
-                components.Dispose();
-            }
-            base.Dispose(disposing);
-        }
-
-        #region Windows Form Designer generated code
-
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
-        private void InitializeComponent()
-        {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(CustomerDashboardForm));
-            this.lblWelcome = new System.Windows.Forms.Label();
-            this.lblPhoneTitle = new System.Windows.Forms.Label();
-            this.lblAddressTitle = new System.Windows.Forms.Label();
-            this.dgvVehicles = new System.Windows.Forms.DataGridView();
-            this.dgvInvoices = new System.Windows.Forms.DataGridView();
-            this.lblVehicleTitle = new System.Windows.Forms.Label();
-            this.lblInvoicesRitle = new System.Windows.Forms.Label();
-            this.btnLogout = new System.Windows.Forms.Button();
-            this.lblAddress = new System.Windows.Forms.Label();
-            this.lblPhone = new System.Windows.Forms.Label();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvVehicles)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvInvoices)).BeginInit();
-            this.SuspendLayout();
-            // 
-            // lblWelcome
-            // 
-            this.lblWelcome.AutoSize = true;
-            this.lblWelcome.BackColor = System.Drawing.Color.Transparent;
-            this.lblWelcome.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblWelcome.ForeColor = System.Drawing.Color.White;
-            this.lblWelcome.Location = new System.Drawing.Point(54, 32);
-            this.lblWelcome.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblWelcome.Name = "lblWelcome";
-            this.lblWelcome.Size = new System.Drawing.Size(178, 25);
-            this.lblWelcome.TabIndex = 0;
-            this.lblWelcome.Text = "Welcome,[Name]";
-            // 
-            // lblPhoneTitle
-            // 
-            this.lblPhoneTitle.AutoSize = true;
-            this.lblPhoneTitle.BackColor = System.Drawing.Color.Transparent;
-            this.lblPhoneTitle.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPhoneTitle.ForeColor = System.Drawing.Color.White;
-            this.lblPhoneTitle.Location = new System.Drawing.Point(55, 93);
-            this.lblPhoneTitle.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblPhoneTitle.Name = "lblPhoneTitle";
-            this.lblPhoneTitle.Size = new System.Drawing.Size(69, 23);
-            this.lblPhoneTitle.TabIndex = 1;
-            this.lblPhoneTitle.Text = "Phone :";
-            this.lblPhoneTitle.Click += new System.EventHandler(this.lblPhone_Click);
-            // 
-            // lblAddressTitle
-            // 
-            this.lblAddressTitle.AutoSize = true;
-            this.lblAddressTitle.BackColor = System.Drawing.Color.Transparent;
-            this.lblAddressTitle.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblAddressTitle.ForeColor = System.Drawing.Color.White;
-            this.lblAddressTitle.Location = new System.Drawing.Point(55, 129);
-            this.lblAddressTitle.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblAddressTitle.Name = "lblAddressTitle";
-            this.lblAddressTitle.Size = new System.Drawing.Size(84, 23);
-            this.lblAddressTitle.TabIndex = 2;
-            this.lblAddressTitle.Text = "Address :";
-            this.lblAddressTitle.Click += new System.EventHandler(this.lblAddress_Click);
-            // 
-            // dgvVehicles
-            // 
-            this.dgvVehicles.AllowUserToAddRows = false;
-            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black;
-            this.dgvVehicles.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
-            this.dgvVehicles.BackgroundColor = System.Drawing.Color.White;
-            this.dgvVehicles.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.dgvVehicles.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvVehicles.Location = new System.Drawing.Point(202, 120);
-            this.dgvVehicles.Margin = new System.Windows.Forms.Padding(4);
-            this.dgvVehicles.Name = "dgvVehicles";
-            this.dgvVehicles.ReadOnly = true;
-            this.dgvVehicles.RowHeadersWidth = 51;
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.Black;
-            this.dgvVehicles.RowsDefaultCellStyle = dataGridViewCellStyle2;
-            this.dgvVehicles.RowTemplate.Height = 24;
-            this.dgvVehicles.Size = new System.Drawing.Size(491, 180);
-            this.dgvVehicles.TabIndex = 3;
-            // 
-            // dgvInvoices
-            // 
-            this.dgvInvoices.AllowUserToAddRows = false;
-            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.Black;
-            this.dgvInvoices.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle3;
-            this.dgvInvoices.BackgroundColor = System.Drawing.Color.White;
-            this.dgvInvoices.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvInvoices.Location = new System.Drawing.Point(202, 331);
-            this.dgvInvoices.Margin = new System.Windows.Forms.Padding(4);
-            this.dgvInvoices.Name = "dgvInvoices";
-            this.dgvInvoices.ReadOnly = true;
-            this.dgvInvoices.RowHeadersWidth = 51;
-            dataGridViewCellStyle4.ForeColor = System.Drawing.Color.Black;
-            this.dgvInvoices.RowsDefaultCellStyle = dataGridViewCellStyle4;
-            this.dgvInvoices.RowTemplate.Height = 24;
-            this.dgvInvoices.Size = new System.Drawing.Size(491, 180);
-            this.dgvInvoices.TabIndex = 4;
-            this.dgvInvoices.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvInvoices_CellContentClick);
-            // 
-            // lblVehicleTitle
-            // 
-            this.lblVehicleTitle.AutoSize = true;
-            this.lblVehicleTitle.BackColor = System.Drawing.Color.Transparent;
-            this.lblVehicleTitle.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblVehicleTitle.ForeColor = System.Drawing.Color.White;
-            this.lblVehicleTitle.Location = new System.Drawing.Point(391, 93);
-            this.lblVehicleTitle.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblVehicleTitle.Name = "lblVehicleTitle";
-            this.lblVehicleTitle.Size = new System.Drawing.Size(103, 23);
-            this.lblVehicleTitle.TabIndex = 5;
-            this.lblVehicleTitle.Text = "My Vehicles";
-            // 
-            // lblInvoicesRitle
-            // 
-            this.lblInvoicesRitle.AutoSize = true;
-            this.lblInvoicesRitle.BackColor = System.Drawing.Color.Transparent;
-            this.lblInvoicesRitle.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblInvoicesRitle.ForeColor = System.Drawing.Color.White;
-            this.lblInvoicesRitle.Location = new System.Drawing.Point(342, 304);
-            this.lblInvoicesRitle.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblInvoicesRitle.Name = "lblInvoicesRitle";
-            this.lblInvoicesRitle.Size = new System.Drawing.Size(193, 23);
-            this.lblInvoicesRitle.TabIndex = 6;
-            this.lblInvoicesRitle.Text = "My Invoices and Status";
-            // 
-            // btnLogout
-            // 
-            this.btnLogout.BackColor = System.Drawing.Color.Transparent;
-            this.btnLogout.FlatAppearance.BorderSize = 3;
-            this.btnLogout.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLogout.ForeColor = System.Drawing.Color.Black;
-            this.btnLogout.Location = new System.Drawing.Point(738, 477);
-            this.btnLogout.Margin = new System.Windows.Forms.Padding(4);
-            this.btnLogout.Name = "btnLogout";
-            this.btnLogout.Size = new System.Drawing.Size(80, 34);
-            this.btnLogout.TabIndex = 7;
-            this.btnLogout.Text = "Logout";
-            this.btnLogout.UseVisualStyleBackColor = false;
-            this.btnLogout.Click += new System.EventHandler(this.btnLogout_Click);
-            // 
-            // lblAddress
-            // 
-            this.lblAddress.AutoSize = true;
-            this.lblAddress.BackColor = System.Drawing.Color.Transparent;
-            this.lblAddress.Location = new System.Drawing.Point(171, 185);
-            this.lblAddress.Name = "lblAddress";
-            this.lblAddress.Size = new System.Drawing.Size(0, 23);
-            this.lblAddress.TabIndex = 8;
-            // 
-            // lblPhone
-            // 
-            this.lblPhone.AutoSize = true;
-            this.lblPhone.BackColor = System.Drawing.Color.Transparent;
-            this.lblPhone.Location = new System.Drawing.Point(156, 143);
-            this.lblPhone.Name = "lblPhone";
-            this.lblPhone.Size = new System.Drawing.Size(0, 23);
-            this.lblPhone.TabIndex = 9;
-            // 
-            // CustomerDashboardForm
-            // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 23F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
-            this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(882, 553);
-            this.Controls.Add(this.lblPhone);
-            this.Controls.Add(this.lblAddress);
-            this.Controls.Add(this.btnLogout);
-            this.Controls.Add(this.lblInvoicesRitle);
-            this.Controls.Add(this.lblVehicleTitle);
-            this.Controls.Add(this.dgvInvoices);
-            this.Controls.Add(this.dgvVehicles);
-            this.Controls.Add(this.lblAddressTitle);
-            this.Controls.Add(this.lblPhoneTitle);
-            this.Controls.Add(this.lblWelcome);
-            this.DoubleBuffered = true;
-            this.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Margin = new System.Windows.Forms.Padding(4);
-            this.Name = "CustomerDashboardForm";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "CustomerDashboardForm";
-            this.Load += new System.EventHandler(this.CustomerDashboardForm_Load);
-            ((System.ComponentModel.ISupportInitialize)(this.dgvVehicles)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvInvoices)).EndInit();
-            this.ResumeLayout(false);
-            this.PerformLayout();
-
-        }
-
-        #endregion
-
-        private System.Windows.Forms.Label lblWelcome;
-        private System.Windows.Forms.Label lblPhoneTitle;
-        private System.Windows.Forms.Label lblAddressTitle;
-        private System.Windows.Forms.DataGridView dgvVehicles;
-        private System.Windows.Forms.DataGridView dgvInvoices;
-        private System.Windows.Forms.Label lblVehicleTitle;
-        private System.Windows.Forms.Label lblInvoicesRitle;
-        private System.Windows.Forms.Button btnLogout;
-        private System.Windows.Forms.Label lblAddress;
-        private System.Windows.Forms.Label lblPhone;
-    }
+ partial class CustomerDashboardForm
+ {
+  private System.ComponentModel.IContainer components;
+  private Label lblWelcome,lblPhoneTitle,lblAddressTitle,lblVehicleTitle,lblInvoicesRitle,lblAddress,lblPhone;
+  private DataGridView dgvVehicles,dgvInvoices;
+  private Button btnLogout;
+  protected override void Dispose(bool disposing) { if(disposing && components!=null) components.Dispose(); base.Dispose(disposing); }
+  private void InitializeComponent()
+  {
+   SuspendLayout();
+   AutoScaleDimensions=new SizeF(96F,96F); AutoScaleMode=AutoScaleMode.Dpi;
+   ClientSize=new Size(1120,650); MinimumSize=new Size(900,580);
+   BackColor=Color.FromArgb(11,23,38); ForeColor=Color.White; Font=new Font("Segoe UI",10F);
+   StartPosition=FormStartPosition.CenterScreen; Text="Smart TukTuk | Customer Dashboard"; Name="CustomerDashboardForm";
+   var root=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=2,RowCount=1,Margin=new Padding(0) };
+   root.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,225)); root.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));
+   var side=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=1,RowCount=4,Padding=new Padding(15),Margin=new Padding(0),BackColor=Color.FromArgb(22,38,56) };
+   side.RowStyles.Add(new RowStyle(SizeType.Absolute,100)); side.RowStyles.Add(new RowStyle(SizeType.Absolute,48)); side.RowStyles.Add(new RowStyle(SizeType.Percent,100)); side.RowStyles.Add(new RowStyle(SizeType.Absolute,50));
+   side.Controls.Add(new Label { Text="SMART TUKTUK\r\nCUSTOMER PORTAL",Dock=DockStyle.Fill,Font=new Font("Segoe UI",14F,FontStyle.Bold),ForeColor=Color.FromArgb(255,145,0),TextAlign=ContentAlignment.MiddleLeft },0,0);
+   side.Controls.Add(new Label { Text="  MY DASHBOARD",Dock=DockStyle.Fill,BackColor=Color.FromArgb(255,145,0),ForeColor=Color.FromArgb(11,23,38),TextAlign=ContentAlignment.MiddleLeft,Font=new Font("Segoe UI",11F,FontStyle.Bold) },0,1);
+   var profile=new FlowLayoutPanel { Dock=DockStyle.Fill,FlowDirection=FlowDirection.TopDown,WrapContents=false,AutoScroll=true,Padding=new Padding(3,20,0,0) };
+   profile.Controls.Add(new Label { Text="MY PROFILE",AutoSize=true,ForeColor=Color.FromArgb(255,145,0),Font=new Font("Segoe UI",11F,FontStyle.Bold) });
+   lblPhone=new Label { Text="Phone",AutoSize=true,Margin=new Padding(3,20,3,4),ForeColor=Color.FromArgb(173,188,205) };
+   lblPhoneTitle=new Label { Text="—",AutoSize=true,MaximumSize=new Size(175,0) }; lblPhoneTitle.Click+=lblPhone_Click;
+   lblAddress=new Label { Text="Address",AutoSize=true,Margin=new Padding(3,20,3,4),ForeColor=Color.FromArgb(173,188,205) };
+   lblAddressTitle=new Label { Text="—",AutoSize=true,MaximumSize=new Size(175,0) }; lblAddressTitle.Click+=lblAddress_Click;
+   profile.Controls.AddRange(new Control[]{lblPhone,lblPhoneTitle,lblAddress,lblAddressTitle}); side.Controls.Add(profile,0,2);
+   btnLogout=new Button { Text="Sign out",Dock=DockStyle.Fill,FlatStyle=FlatStyle.Flat,Cursor=Cursors.Hand }; btnLogout.Click+=btnLogout_Click; side.Controls.Add(btnLogout,0,3);
+   var body=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=1,RowCount=4,Padding=new Padding(24),Margin=new Padding(0) };
+   body.RowStyles.Add(new RowStyle(SizeType.Absolute,76)); body.RowStyles.Add(new RowStyle(SizeType.Absolute,112)); body.RowStyles.Add(new RowStyle(SizeType.Percent,44)); body.RowStyles.Add(new RowStyle(SizeType.Percent,56));
+   var header=new Panel { Dock=DockStyle.Fill };
+   lblWelcome=new Label { Text="Welcome",Font=new Font("Segoe UI",24F,FontStyle.Bold),Dock=DockStyle.Top,Height=42,AutoEllipsis=true,UseMnemonic=false };
+   header.Controls.Add(new Label { Text="Your vehicles and service invoices, in one place.",Dock=DockStyle.Bottom,Height=25,ForeColor=Color.FromArgb(173,188,205) }); header.Controls.Add(lblWelcome); body.Controls.Add(header,0,0);
+   var banner=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=2,RowCount=1,BackColor=Color.FromArgb(22,38,56),Margin=new Padding(0,0,0,12) };
+   banner.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,68)); banner.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,32));
+   banner.Controls.Add(new Label { Text="Your journey. Our care.\r\nManage. Maintain. Move forward.",Dock=DockStyle.Fill,Padding=new Padding(15),TextAlign=ContentAlignment.MiddleLeft,Font=new Font("Segoe UI",14F,FontStyle.Bold) },0,0);
+   var art=new PictureBox { Dock=DockStyle.Fill,SizeMode=PictureBoxSizeMode.Zoom };
+   using(var stream=typeof(CustomerDashboardForm).Assembly.GetManifestResourceStream("SmartTukTukSystem.staff_login_art.jpg")) { if(stream!=null) using(var img=Image.FromStream(stream)) using(var bmp=new Bitmap(img)) art.Image=bmp.Clone(new Rectangle(0,img.Height/2,img.Width,img.Height-img.Height/2),System.Drawing.Imaging.PixelFormat.Format32bppArgb); }
+   art.Disposed+=(sender,args)=>{if(art.Image!=null) art.Image.Dispose();}; banner.Controls.Add(art,1,0); body.Controls.Add(banner,0,1);
+   lblVehicleTitle=new Label { Text="My Vehicles",Dock=DockStyle.Fill,Font=new Font("Segoe UI",14F,FontStyle.Bold),TextAlign=ContentAlignment.MiddleLeft };
+   lblInvoicesRitle=new Label { Text="My Invoices",Dock=DockStyle.Fill,Font=new Font("Segoe UI",14F,FontStyle.Bold),TextAlign=ContentAlignment.MiddleLeft };
+   dgvVehicles=CreateGrid("dgvVehicles"); dgvInvoices=CreateGrid("dgvInvoices"); dgvInvoices.CellContentClick+=dgvInvoices_CellContentClick;
+   dgvVehicles.DataBindingComplete+=(sender,args)=>{RenameColumn(dgvVehicles,"RegistrationNo","Registration No.");};
+   dgvInvoices.DataBindingComplete+=(sender,args)=>{RenameColumn(dgvInvoices,"ServiceCharge","Service Charge"); RenameColumn(dgvInvoices,"PartsCharge","Parts Charge"); RenameColumn(dgvInvoices,"TotalAmount","Total Amount"); RenameColumn(dgvInvoices,"InvoiceDate","Invoice Date");};
+   body.Controls.Add(CreateSection(lblVehicleTitle,dgvVehicles),0,2); body.Controls.Add(CreateSection(lblInvoicesRitle,dgvInvoices),0,3);
+   root.Controls.Add(side,0,0); root.Controls.Add(body,1,0); Controls.Add(root); Load+=CustomerDashboardForm_Load; ResumeLayout(false);
+  }
+  private void RenameColumn(DataGridView grid,string name,string title) { if(grid.Columns.Contains(name)) grid.Columns[name].HeaderText=title; }
+  private TableLayoutPanel CreateSection(Label title,DataGridView grid) {
+   var panel=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=1,RowCount=2,Padding=new Padding(12),Margin=new Padding(0,0,0,10),BackColor=Color.FromArgb(22,38,56) };
+   panel.RowStyles.Add(new RowStyle(SizeType.Absolute,34)); panel.RowStyles.Add(new RowStyle(SizeType.Percent,100)); panel.Controls.Add(title,0,0); panel.Controls.Add(grid,0,1); return panel;
+  }
+  private DataGridView CreateGrid(string name) {
+   var grid=new DataGridView { Name=name,Dock=DockStyle.Fill,ReadOnly=true,AllowUserToAddRows=false,AllowUserToDeleteRows=false,RowHeadersVisible=false,AutoSizeColumnsMode=DataGridViewAutoSizeColumnsMode.Fill,BackgroundColor=Color.FromArgb(22,38,56),BorderStyle=BorderStyle.None,GridColor=Color.FromArgb(44,59,77),EnableHeadersVisualStyles=false,SelectionMode=DataGridViewSelectionMode.FullRowSelect,ColumnHeadersHeight=32,ColumnHeadersHeightSizeMode=DataGridViewColumnHeadersHeightSizeMode.DisableResizing };
+   grid.ColumnHeadersDefaultCellStyle=new DataGridViewCellStyle { BackColor=Color.FromArgb(30,48,67),ForeColor=Color.FromArgb(255,145,0),Font=new Font("Segoe UI",10F,FontStyle.Bold) };
+   grid.DefaultCellStyle=new DataGridViewCellStyle { BackColor=Color.FromArgb(22,38,56),ForeColor=Color.White,SelectionBackColor=Color.FromArgb(60,76,94),SelectionForeColor=Color.White };
+   grid.AlternatingRowsDefaultCellStyle.BackColor=Color.FromArgb(26,43,61); grid.RowTemplate.Height=30; return grid;
+  }
+ }
 }
