@@ -13,7 +13,7 @@ namespace SmartTukTukSystem.Forms
   {
    SuspendLayout();
    AutoScaleDimensions=new SizeF(96F,96F); AutoScaleMode=AutoScaleMode.Dpi;
-   ClientSize=new Size(1120,650); MinimumSize=new Size(900,580);
+   ClientSize=new Size(1120,710); MinimumSize=new Size(1000,690);
    BackColor=Color.FromArgb(11,23,38); ForeColor=Color.White; Font=new Font("Segoe UI",10F);
    StartPosition=FormStartPosition.CenterScreen; Text="Smart TukTuk | Customer Dashboard"; Name="CustomerDashboardForm";
    var root=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=2,RowCount=1,Margin=new Padding(0) };
@@ -30,13 +30,13 @@ namespace SmartTukTukSystem.Forms
    lblAddressTitle=new Label { Text="—",AutoSize=true,MaximumSize=new Size(175,0) }; lblAddressTitle.Click+=lblAddress_Click;
    profile.Controls.AddRange(new Control[]{lblPhone,lblPhoneTitle,lblAddress,lblAddressTitle}); side.Controls.Add(profile,0,2);
    btnLogout=new Button { Text="Sign out",Dock=DockStyle.Fill,FlatStyle=FlatStyle.Flat,Cursor=Cursors.Hand }; btnLogout.Click+=btnLogout_Click; side.Controls.Add(btnLogout,0,3);
-   var body=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=1,RowCount=4,Padding=new Padding(24),Margin=new Padding(0) };
-   body.RowStyles.Add(new RowStyle(SizeType.Absolute,76)); body.RowStyles.Add(new RowStyle(SizeType.Absolute,112)); body.RowStyles.Add(new RowStyle(SizeType.Percent,44)); body.RowStyles.Add(new RowStyle(SizeType.Percent,56));
+   var body=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=1,RowCount=5,Padding=new Padding(24),Margin=new Padding(0) };
+   body.RowStyles.Add(new RowStyle(SizeType.Absolute,76)); body.RowStyles.Add(new RowStyle(SizeType.Absolute,112)); body.RowStyles.Add(new RowStyle(SizeType.Absolute,88)); body.RowStyles.Add(new RowStyle(SizeType.Percent,44)); body.RowStyles.Add(new RowStyle(SizeType.Percent,56));
    var header=new Panel { Dock=DockStyle.Fill };
    lblWelcome=new Label { Text="Welcome",Font=new Font("Segoe UI",24F,FontStyle.Bold),Dock=DockStyle.Top,Height=42,AutoEllipsis=true,UseMnemonic=false };
    header.Controls.Add(new Label { Text="Your vehicles and service invoices, in one place.",Dock=DockStyle.Bottom,Height=25,ForeColor=Color.FromArgb(173,188,205) }); header.Controls.Add(lblWelcome); body.Controls.Add(header,0,0);
    var banner=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=2,RowCount=1,BackColor=Color.FromArgb(22,38,56),Margin=new Padding(0,0,0,12) };
-   banner.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,68)); banner.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,32));
+   banner.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,58)); banner.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,42));
    banner.Controls.Add(new Label { Text="Your journey. Our care.\r\nManage. Maintain. Move forward.",Dock=DockStyle.Fill,Padding=new Padding(15),TextAlign=ContentAlignment.MiddleLeft,Font=new Font("Segoe UI",14F,FontStyle.Bold) },0,0);
    var art=new PictureBox { Dock=DockStyle.Fill,SizeMode=PictureBoxSizeMode.Zoom };
    using(var stream=typeof(CustomerDashboardForm).Assembly.GetManifestResourceStream("SmartTukTukSystem.staff_login_art.jpg")) { if(stream!=null) using(var img=Image.FromStream(stream)) using(var bmp=new Bitmap(img)) art.Image=bmp.Clone(new Rectangle(0,img.Height/2,img.Width,img.Height-img.Height/2),System.Drawing.Imaging.PixelFormat.Format32bppArgb); }
@@ -46,8 +46,31 @@ namespace SmartTukTukSystem.Forms
    dgvVehicles=CreateGrid("dgvVehicles"); dgvInvoices=CreateGrid("dgvInvoices"); dgvInvoices.CellContentClick+=dgvInvoices_CellContentClick;
    dgvVehicles.DataBindingComplete+=(sender,args)=>{RenameColumn(dgvVehicles,"RegistrationNo","Registration No.");};
    dgvInvoices.DataBindingComplete+=(sender,args)=>{RenameColumn(dgvInvoices,"ServiceCharge","Service Charge"); RenameColumn(dgvInvoices,"PartsCharge","Parts Charge"); RenameColumn(dgvInvoices,"TotalAmount","Total Amount"); RenameColumn(dgvInvoices,"InvoiceDate","Invoice Date");};
-   body.Controls.Add(CreateSection(lblVehicleTitle,dgvVehicles),0,2); body.Controls.Add(CreateSection(lblInvoicesRitle,dgvInvoices),0,3);
+   var summary=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=2,RowCount=1,Margin=new Padding(0,0,0,10) };
+   summary.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,50)); summary.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,50));
+   var vehicleCount=SummaryCard(summary,0,"Registered vehicles");
+   var invoiceCount=SummaryCard(summary,1,"Service invoices");
+   dgvVehicles.DataBindingComplete+=(sender,args)=>vehicleCount.Text=dgvVehicles.Rows.Count.ToString();
+   dgvInvoices.DataBindingComplete+=(sender,args)=>invoiceCount.Text=dgvInvoices.Rows.Count.ToString();
+   body.Controls.Add(summary,0,2);
+   body.Controls.Add(CreateSection(lblVehicleTitle,dgvVehicles),0,3); body.Controls.Add(CreateSection(lblInvoicesRitle,dgvInvoices),0,4);
+   EmptyMessage(dgvVehicles,"No vehicles registered yet.");
+   EmptyMessage(dgvInvoices,"No invoices available yet.");
    root.Controls.Add(side,0,0); root.Controls.Add(body,1,0); Controls.Add(root); Load+=CustomerDashboardForm_Load; ResumeLayout(false);
+  }
+  private Label SummaryCard(TableLayoutPanel parent,int column,string title) {
+   var card=new Panel { Dock=DockStyle.Fill,BackColor=Color.FromArgb(22,38,56),Margin=new Padding(0,0,8,0) };
+   card.Controls.Add(new Label { Text=title,Location=new Point(14,9),AutoSize=true,ForeColor=Color.FromArgb(173,188,205) });
+   var count=new Label { Text="—",Location=new Point(14,29),AutoSize=true,Font=new Font("Segoe UI",21F,FontStyle.Bold),ForeColor=Color.FromArgb(255,145,0) };
+   card.Controls.Add(count); parent.Controls.Add(card,column,0); return count;
+  }
+  private void EmptyMessage(DataGridView grid,string message) {
+   grid.Paint+=(sender,args)=>{
+    if(grid.DataSource==null || grid.Rows.Count!=0) return;
+    var area=new Rectangle(0,grid.ColumnHeadersHeight,grid.ClientSize.Width,System.Math.Max(0,grid.ClientSize.Height-grid.ColumnHeadersHeight));
+    TextRenderer.DrawText(args.Graphics,message,grid.Font,area,Color.FromArgb(173,188,205),TextFormatFlags.HorizontalCenter|TextFormatFlags.VerticalCenter);
+   };
+   grid.DataBindingComplete+=(sender,args)=>grid.Invalidate();
   }
   private void RenameColumn(DataGridView grid,string name,string title) { if(grid.Columns.Contains(name)) grid.Columns[name].HeaderText=title; }
   private TableLayoutPanel CreateSection(Label title,DataGridView grid) {
@@ -56,7 +79,7 @@ namespace SmartTukTukSystem.Forms
   }
   private DataGridView CreateGrid(string name) {
    var grid=new DataGridView { Name=name,Dock=DockStyle.Fill,ReadOnly=true,AllowUserToAddRows=false,AllowUserToDeleteRows=false,RowHeadersVisible=false,AutoSizeColumnsMode=DataGridViewAutoSizeColumnsMode.Fill,BackgroundColor=Color.FromArgb(22,38,56),BorderStyle=BorderStyle.None,GridColor=Color.FromArgb(44,59,77),EnableHeadersVisualStyles=false,SelectionMode=DataGridViewSelectionMode.FullRowSelect,ColumnHeadersHeight=32,ColumnHeadersHeightSizeMode=DataGridViewColumnHeadersHeightSizeMode.DisableResizing };
-   grid.ColumnHeadersDefaultCellStyle=new DataGridViewCellStyle { BackColor=Color.FromArgb(30,48,67),ForeColor=Color.FromArgb(255,145,0),Font=new Font("Segoe UI",10F,FontStyle.Bold) };
+   grid.ColumnHeadersBorderStyle=DataGridViewHeaderBorderStyle.Single; grid.CellBorderStyle=DataGridViewCellBorderStyle.SingleHorizontal; grid.ColumnHeadersDefaultCellStyle=new DataGridViewCellStyle { BackColor=Color.FromArgb(30,48,67),ForeColor=Color.FromArgb(255,145,0),Font=new Font("Segoe UI",10F,FontStyle.Bold) };
    grid.DefaultCellStyle=new DataGridViewCellStyle { BackColor=Color.FromArgb(22,38,56),ForeColor=Color.White,SelectionBackColor=Color.FromArgb(60,76,94),SelectionForeColor=Color.White };
    grid.AlternatingRowsDefaultCellStyle.BackColor=Color.FromArgb(26,43,61); grid.RowTemplate.Height=30; return grid;
   }
